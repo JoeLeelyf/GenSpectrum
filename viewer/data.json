@@ -1,0 +1,1449 @@
+{
+ "models": [
+  {
+   "key": "gpt-image-2",
+   "label": "GPT-Image-2",
+   "color": "#6366f1",
+   "eval": true
+  },
+  {
+   "key": "gemini-3.1-flash-image-preview",
+   "label": "Gemini 3.1 Flash",
+   "color": "#4285f4",
+   "eval": true
+  },
+  {
+   "key": "doubao-seedream-5-0-260128",
+   "label": "Doubao Seedream 5.0",
+   "color": "#10b981",
+   "eval": true
+  },
+  {
+   "key": "z-image",
+   "label": "Z-Image",
+   "color": "#ec4899",
+   "eval": true
+  },
+  {
+   "key": "qwen-image-2.0-pro",
+   "label": "Qwen-Image 2.0 Pro",
+   "color": "#f59e0b",
+   "eval": false
+  },
+  {
+   "key": "sensenova",
+   "label": "SenseNova",
+   "color": "#0ea5e9",
+   "eval": true
+  },
+  {
+   "key": "sensenova-mot-sft",
+   "label": "SenseNova MoT-SFT",
+   "color": "#7c3aed",
+   "eval": true
+  },
+  {
+   "key": "sensenova-mot-infographic",
+   "label": "SenseNova MoT-Info",
+   "color": "#fb923c",
+   "eval": true
+  }
+ ],
+ "majors": [
+  {
+   "name": "设计/UI",
+   "count": 8
+  },
+  {
+   "name": "商业/广告",
+   "count": 8
+  },
+  {
+   "name": "艺术/插画",
+   "count": 8
+  },
+  {
+   "name": "人物/肖像",
+   "count": 8
+  },
+  {
+   "name": "风景/场景",
+   "count": 8
+  },
+  {
+   "name": "文字/排版",
+   "count": 8
+  },
+  {
+   "name": "动物/生物",
+   "count": 8
+  },
+  {
+   "name": "汽车",
+   "count": 8
+  },
+  {
+   "name": "其他",
+   "count": 8
+  }
+ ],
+ "prompts": [
+  {
+   "hash": "5d551783abdaad40c63ccdaa9979d16b9099abe6",
+   "major": "设计/UI",
+   "sub": "信息图表",
+   "source": "pexels",
+   "prompt": "The laptop screen displays a grid of social media posts, likely from an Instagram feed, featuring a curated collection of lifestyle and aesthetic imagery. The images include a woman in a dark top standing beside a white chair, a close-up of a decorative ceramic plate with intricate blue and white patterns, a beach scene with silhouettes of people walking along the shore, a woman with dark hair in a black top gazing thoughtfully, and a collection of small floral arrangements in white containers. The screen’s interface shows typical Instagram elements such as profile icons, like buttons, and comment sections, all rendered in a clean, modern layout with soft, warm lighting. The laptop itself is a sleek, dark gray MacBook Air, its keyboard and trackpad visible in sharp focus, while the background is softly blurred, revealing a white wicker chair and a stack of books or magazines resting on a light-colored surface, contributing to a cozy, minimalist workspace ambiance.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/5d551783abdaad40c63ccdaa9979d16b9099abe6/original.webp",
+    "gpt-image-2": "assets/5d551783abdaad40c63ccdaa9979d16b9099abe6/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/5d551783abdaad40c63ccdaa9979d16b9099abe6/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/5d551783abdaad40c63ccdaa9979d16b9099abe6/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/5d551783abdaad40c63ccdaa9979d16b9099abe6/z-image.webp",
+    "qwen-image-2.0-pro": "assets/5d551783abdaad40c63ccdaa9979d16b9099abe6/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/5d551783abdaad40c63ccdaa9979d16b9099abe6/sensenova.webp",
+    "sensenova-mot-sft": "assets/5d551783abdaad40c63ccdaa9979d16b9099abe6/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/5d551783abdaad40c63ccdaa9979d16b9099abe6/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "ce22050ca9424d43dd640f7e81b41a3b5ef4fc36",
+   "major": "设计/UI",
+   "sub": "信息图表",
+   "source": "pexels",
+   "prompt": "A minimalist workspace features a clipboard with a white sheet of paper labeled \"Camera Manual\" in bold black font, accompanied by a vertical list of evenly spaced blue circular checkboxes, resting on a light brown cardboard backing with a shiny silver metal clip at the top. Beside it lies a sleek white fountain pen with a black nib and a matching cap, positioned diagonally across the marble surface. To the right, a modern silver laptop with a black keyboard and a dark screen is partially open, its keys clearly visible and reflecting soft ambient light. The entire arrangement sits atop a polished white marble desk with subtle gray veining, creating a clean, professional, and organized aesthetic under bright, even lighting.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/ce22050ca9424d43dd640f7e81b41a3b5ef4fc36/original.webp",
+    "gpt-image-2": "assets/ce22050ca9424d43dd640f7e81b41a3b5ef4fc36/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/ce22050ca9424d43dd640f7e81b41a3b5ef4fc36/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/ce22050ca9424d43dd640f7e81b41a3b5ef4fc36/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/ce22050ca9424d43dd640f7e81b41a3b5ef4fc36/z-image.webp",
+    "qwen-image-2.0-pro": "assets/ce22050ca9424d43dd640f7e81b41a3b5ef4fc36/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/ce22050ca9424d43dd640f7e81b41a3b5ef4fc36/sensenova.webp",
+    "sensenova-mot-sft": "assets/ce22050ca9424d43dd640f7e81b41a3b5ef4fc36/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/ce22050ca9424d43dd640f7e81b41a3b5ef4fc36/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "0013f057eecf6bb0b5e2ff44a2c98dca56943d92",
+   "major": "设计/UI",
+   "sub": "信息图表",
+   "source": "crawl",
+   "prompt": "以上传的航拍体量模型为基础图，生成一张面向展览墙面的当代艺术化城市愿景图。将主题彻底转为“夜间城市活力网络”：主要建筑按夜间功能氛围分类，以电光洋红色体块表示文娱与公共活动建筑，以深紫黑体块表示办公与消费建筑，以冷白偏蓝体块表示居住建筑。整体空间结构采用从下方向上延展的对角线构图，让河流和城市界面形成强烈张力，而不是平均铺满画面。插画风格为高端数字拼贴+发光边缘效果，建筑以清晰块面和局部霓虹辉光呈现。周边环境压成深浅极低的灰白线稿地图层，像城市基底扫描图。步行联系系统用高亮琥珀色光带串联建筑，表现夜间人流活跃界面；主要体量外边缘使用干净的黑色描边并辅以少量亮边，增强戏剧性。河流保持蓝色，但加入夜景反光渐变；道路为淡灰色并弱化。交通流线使用半透明粗红箭头，但设计成发光的动态导视符号，悬浮于建筑上方，明确展示主要移动方向。绿化区域以暗绿色块面搭配简化树冠点阵，像夜景公园光影。右上角采用悬浮式信息气泡群展示各建筑类型比例，气泡带轻微玻璃拟态效果，百分比使用对应颜色。整体保持纯白背景但允许主体具有强烈夜景荧光感，画面兼具未来感、展览感与清晰信息层级。",
+   "original_prompt": "以上传的航拍体量模型为基础图,生成一张用于城市设计展示的等轴测鸟瞰图示。使用粉色体块表示文化建筑,紫色体块表示办公与商业建筑,白色体块表示居住建筑,同时将周边环境以极细线条的灰白风格呈现,以弱化其存在。以橙色高亮所有连接建筑的人行路径,并在主要建筑体量(文化、办公商业、居住)外侧加粗黑色描边以强化视觉重点。河流保持蓝色道路保持浅灰色。以半透明的粗红色箭头标注交通流线方向。绿化区域填充树木。右上角以整洁的气泡图形式呈现各建筑类型在基地中所占比例,并以对应颜色标注百分比。整体保持纯白背景、专业图形语言和清晰的视觉层级,以准确传达空间组织与城市动态。",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/0013f057eecf6bb0b5e2ff44a2c98dca56943d92/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/0013f057eecf6bb0b5e2ff44a2c98dca56943d92/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/0013f057eecf6bb0b5e2ff44a2c98dca56943d92/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/0013f057eecf6bb0b5e2ff44a2c98dca56943d92/z-image.webp",
+    "qwen-image-2.0-pro": "assets/0013f057eecf6bb0b5e2ff44a2c98dca56943d92/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/0013f057eecf6bb0b5e2ff44a2c98dca56943d92/sensenova.webp",
+    "sensenova-mot-sft": "assets/0013f057eecf6bb0b5e2ff44a2c98dca56943d92/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/0013f057eecf6bb0b5e2ff44a2c98dca56943d92/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "007131d42b3edf7fb7aa8269b2d093cfa8bbfde7",
+   "major": "设计/UI",
+   "sub": "信息图表",
+   "source": "crawl",
+   "prompt": "转成当代滨水公共艺术导视方案分析图，北欧冷静气质，采用米白留白背景搭配雾蓝、浅石墨与少量铜橙点缀。整体为 3×2 的六边形模块布局，每个六边形独立呈现一个功能节点：观景平台、潮汐花园、步道转角、静思座椅区、轻餐亭外摆、夜间灯光装置。每个模块下方配置英文功能标题与简洁参数说明，并配对应功能图标（细线几何图标，置于六边形描边内，主色为雾蓝）。画面采用轴测分析表达，加入人流动线、铺装分区、视线方向与风环境提示。植物与人物以深灰半透明剪影呈现，船只、水纹、栏杆和灯杆以极细线描绘，信息层级明确，版式克制，分析感强，细节精致。",
+   "original_prompt": "转成现代极简景观建筑方案分析图，小清新低饱和配色，采用白色极简背景搭配灰调与绿色强调色。整体为 2 *3 列的圆形布局，每个圆形构图独立展示一个空间场景；圆形下方配有英文功能说明文字及对应功能图标（圆形边框内的极简线条图标，颜色为绿色），视觉层级清晰。植物和行人以极简黑灰色75%透明度剪影形式呈现。层级清晰，细节丰富。",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/007131d42b3edf7fb7aa8269b2d093cfa8bbfde7/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/007131d42b3edf7fb7aa8269b2d093cfa8bbfde7/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/007131d42b3edf7fb7aa8269b2d093cfa8bbfde7/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/007131d42b3edf7fb7aa8269b2d093cfa8bbfde7/z-image.webp",
+    "qwen-image-2.0-pro": "assets/007131d42b3edf7fb7aa8269b2d093cfa8bbfde7/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/007131d42b3edf7fb7aa8269b2d093cfa8bbfde7/sensenova.webp",
+    "sensenova-mot-sft": "assets/007131d42b3edf7fb7aa8269b2d093cfa8bbfde7/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/007131d42b3edf7fb7aa8269b2d093cfa8bbfde7/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "011db681f41bf920cfc0d570d40db54c1a8c45b9",
+   "major": "设计/UI",
+   "sub": "信息图表",
+   "source": "crawl",
+   "prompt": "{\n  \"type\": \"evolutionary timeline infographic\",\n  \"instruction\": \"Using REFERENCE_0 only for stage count and labeling logic, reinvent the infographic as a lush ecological pop-up book scene viewed in dramatic perspective. Replace the staircase with a series of 25 layered paper-engine terraces unfolding toward the viewer, each terrace representing a different evolutionary habitat. Blend handcrafted cut-paper scenery, tactile shadows, and photorealistic 3D organisms to create a premium editorial infographic that feels imaginative yet informative. Make the visual language bright, tactile, and family-museum friendly, with clean labeling and a highly readable hierarchy.\",\n  \"style\": {\n    \"background\": \"{argument name=\\\"background style\\\" default=\\\"soft studio backdrop with warm off-white paper texture, subtle shadows, and colorful layered cardstock depth\\\"}\",\n    \"staircase\": \"{argument name=\\\"staircase material\\\" default=\\\"replaced by folded paper stages, die-cut platforms, layered cardboard strata, and pop-up mechanics\\\"}\",\n    \"subjects\": \"{argument name=\\\"organism style\\\" default=\\\"high-detail photorealistic 3D organisms emerging from stylized paper habitats\\\"}\"\n  },\n  \"layout\": {\n    \"main_title\": \"{argument name=\\\"main title\\\" default=\\\"人类演化\\\"}\",\n    \"sections\": [\n      {\n        \"position\": \"left floating tab system\",\n        \"count\": 8,\n        \"labels\": [\"L0: 单细胞生命\", \"L1: 多细胞生物\", \"L2: 动物界\", \"L3: 脊索动物\", \"L4: 上陆革命\", \"L5: 哺乳纲\", \"L6: 人科演化\", \"L7: 智人纪元\"]\n      },\n      {\n        \"position\": \"top right folded annotation card\",\n        \"title\": \"获得的功能 / 失去的功能\",\n        \"description\": \"Playful legend with plus and minus icons printed on a pinned paper note\"\n      },\n      {\n        \"position\": \"bottom center pull-out strip\",\n        \"title\": \"演化关键里程碑\",\n        \"count\": 6,\n        \"description\": \"A neat horizontal insert card with 6 silhouette figures in a simplified educational style\"\n      }\n    ],\n    \"centerpiece\": {\n      \"description\": \"Twenty-five numbered pop-up habitat layers receding in perspective, from microscopic aquatic beginnings to future speculative human forms, each featuring a specific organism.\",\n      \"count\": 25,\n      \"notable_elements\": [\n        \"Layer 07: Jellyfish rising from a translucent blue vellum sea fold\",\n        \"Layer 09: Ammonite nestled among curled paper waves and fossil cutouts\",\n        \"Layer 10: Trilobite on a textured shale-colored cardstock shelf\",\n        \"Layer 24: Walking human stepping across an urban-meets-natural paper landscape\",\n        \"Layer 25: {argument name=\\\"future evolution concept\\\" default=\\\"an iridescent holographic paper silhouette with a glowing question mark\\\"}\"\n      ]\n    }\n  }\n}",
+   "original_prompt": "{\n  \"type\": \"evolutionary timeline infographic\",\n  \"instruction\": \"Using REFERENCE_0 as a structural base, transform the flat vector design into a highly realistic 3D infographic. Replace the smooth ramps with distinct stone steps and upgrade all organisms to photorealistic 3D models.\",\n  \"style\": {\n    \"background\": \"{argument name=\\\"background style\\\" default=\\\"vintage textured parchment paper\\\"}\",\n    \"staircase\": \"{argument name=\\\"staircase material\\\" default=\\\"realistic textured stone blocks\\\"}\",\n    \"subjects\": \"{argument name=\\\"organism style\\\" default=\\\"highly detailed photorealistic 3D renders\\\"}\"\n  },\n  \"layout\": {\n    \"main_title\": \"{argument name=\\\"main title\\\" default=\\\"人类演化\\\"}\",\n    \"sections\": [\n      {\n        \"position\": \"left sidebar\",\n        \"count\": 8,\n        \"labels\": [\"L0: 单细胞生命\", \"L1: 多细胞生物\", \"L2: 动物界\", \"L3: 脊索动物\", \"L4: 上陆革命\", \"L5: 哺乳纲\", \"L6: 人科演化\", \"L7: 智人纪元\"]\n      },\n      {\n        \"position\": \"top right\",\n        \"title\": \"获得的功能 / 失去的功能\",\n        \"description\": \"Legend with plus and minus icons\"\n      },\n      {\n        \"position\": \"bottom center\",\n        \"title\": \"演化关键里程碑\",\n        \"count\": 6,\n        \"description\": \"Timeline with a silhouette graphic of 6 figures showing ape-to-human evolution\"\n      }\n    ],\n    \"centerpiece\": {\n      \"description\": \"Winding stone staircase with 25 numbered steps featuring specific organisms.\",\n      \"count\": 25,\n      \"notable_elements\": [\n        \"Step 07: Jellyfish\",\n        \"Step 09: Ammonite\",\n        \"Step 10: Trilobite\",\n        \"Step 24: Walking human\",\n        \"Step 25: {argument name=\\\"future evolution concept\\\" default=\\\"glowing cosmic silhouette with a question mark\\\"}\"\n      ]\n    }\n  }\n}",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/011db681f41bf920cfc0d570d40db54c1a8c45b9/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/011db681f41bf920cfc0d570d40db54c1a8c45b9/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/011db681f41bf920cfc0d570d40db54c1a8c45b9/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/011db681f41bf920cfc0d570d40db54c1a8c45b9/z-image.webp",
+    "qwen-image-2.0-pro": "assets/011db681f41bf920cfc0d570d40db54c1a8c45b9/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/011db681f41bf920cfc0d570d40db54c1a8c45b9/sensenova.webp",
+    "sensenova-mot-sft": "assets/011db681f41bf920cfc0d570d40db54c1a8c45b9/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/011db681f41bf920cfc0d570d40db54c1a8c45b9/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "029f51842316fa935ae90f91ecab53b44a11bef5",
+   "major": "设计/UI",
+   "sub": "信息图表",
+   "source": "crawl",
+   "prompt": "生成一张复古中式养生药铺招贴风的信息海报，竖版 3:4。整体视觉改为“新国潮木版套色插画 + 草本养护图解”系统，不使用韩系手账、水彩分区，也不要Q版红发女孩。背景为温润宣纸米色，带轻微纤维肌理与旧纸压痕。画面结构采用上中下三段式：顶部是手写招牌感标题匾额，四角配草叶、艾草、山茶花与小铜铃；中部为主场景，一位精神但略显疲惫的年轻东方女孩坐在木窗边，被晨风、清水、舒展动作环绕；下部做成药铺抽屉式信息栏，每条建议像一味“清醒方”。插画风格使用木刻感线条、轻套色平涂、少量颗粒肌理，轮廓为深棕墨线。配色以黛青、豆绿、朱砂橘、米白、淡藤黄为主，克制而有东方草本气质。将“熬夜后当天怎么救”作为主标题，副标题写“3. 快速提神不伤身”。三条信息分别以古法养护图解呈现：1）冷水洗脸、开窗通风、走动5分钟——配铜盆清水、半开的木窗、流动晨风和轻步小脚印；2）做轻度拉伸、深蹲，比咖啡管用——配舒展四肢的小人图示与筋骨舒展纹样；3）咖啡只在上午9-11点喝，下午3点后别碰，影响当晚睡眠——配复古小座钟、咖啡杯、月亮与睡眠云纹，清楚标出时间。文字层级明确，标题为书法感手写字，正文为清晰印刷体，留白充足，装饰使用草药、小云纹、晨风线、铜器小物，整体像一张治愈又专业的中式作息养护海报。",
+   "original_prompt": "生成一张韩系治愈水彩手账风格(Korean HealingWatercolorScrapbook Style)的竖版信息图，比例为 3:4。视觉风格规范: 构图与分区: 摒弃生硬的边框线，采用柔和的水彩晕染云朵、水波或渐变色块(Soft watercolorclouds and color washes)进行自然、有呼吸感的分区。画面顶部设置一个带有绿叶、小花或星星点缀的手绘感主标题区。核心人物IP(画面灵魂): 画面中穿插一位元气可爱的Q版红发高马尾女孩作为主角，她穿着舒适温柔的日常服饰(如针织衫、连衣裙)。请让她在不同的信息区块中，做出与文字内容高度相关的生动动作，用她来串联起整张图的故事线。色彩与材质: 背景使用干净温暖的浅米白色。各个水彩分区的底色使用低饱和度的治愈系马卡龙色(如:婴儿蓝、蜜桃粉、薄荷绿、暖鹅黄)。整体色彩轻盈、透气，水彩边缘要有自然的晕染过渡。绘画线条: 拒绝生硬的纯黑线条，使用柔和的深棕色或暖灰色(Warm brown outlines)进行手绘描边，线条要圆润、可爱、带有插画师的速写温度。装饰符号: 在人物、文字和留白处，点缀丰富且高度相关的手绘小图标(如:带表情的小闹钟、太阳、小水滴、爱心、发光的小灯泡、四角星、小脚印等)，增强画面的趣味性和视觉记忆点。替代原则: 若涉及敏感人物或版权内容，请统转化为这位红发高马尾女孩或她身边可爱的小动物、拟人化物品。输入内容: 熬夜后当天怎么救。3.快速提神不伤身。冷水洗脸、开窗通风、走动5分钟。做轻度拉伸、深蹲，比咖啡管用。咖啡只在上午9-11点喝，下午3点后别碰，影响当晚睡眠。",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/029f51842316fa935ae90f91ecab53b44a11bef5/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/029f51842316fa935ae90f91ecab53b44a11bef5/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/029f51842316fa935ae90f91ecab53b44a11bef5/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/029f51842316fa935ae90f91ecab53b44a11bef5/z-image.webp",
+    "qwen-image-2.0-pro": "assets/029f51842316fa935ae90f91ecab53b44a11bef5/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/029f51842316fa935ae90f91ecab53b44a11bef5/sensenova.webp",
+    "sensenova-mot-sft": "assets/029f51842316fa935ae90f91ecab53b44a11bef5/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/029f51842316fa935ae90f91ecab53b44a11bef5/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "02d872d364c1a0ef14f4bbd902b7c201e2a79e33",
+   "major": "设计/UI",
+   "sub": "信息图表",
+   "source": "crawl",
+   "prompt": "将原图改写为“超简现代主义城市网格分析海报”，完全摒弃卫星底图质感，改用高度抽象化的几何构成。背景为纯白或极浅暖灰，建筑、街区、开放空间被压缩成规则矩形、折线和留白区，形成类似国际主义平面设计海报的秩序感。空间结构不追求逐栋真实，而强调道路骨架、街区尺度与路网密度的抽象关系。道路层级使用极少数高识别配色：主干路纯黑粗线，次干路朱红中线，支路浅灰细线，步行联系路径用亮黄虚线点缀；建筑体块为统一深灰矩形，绿地与水体只保留极简色块，如鼠尾草绿和冷灰蓝。版式采用强网格系统，标题区、图例区、主图区分明，可留出大面积空白，整体具有瑞士平面设计、现代建筑图解和艺术展海报融合的气质。无纹理、无阴影、无多余装饰，信息高度提纯，画面极其克制但专业，生成一张清晰表达城市道路层级与空间结构关系的高质量交通道路分析图。",
+   "original_prompt": "将卫星底图去色重绘处理，色彩色调为单色系灰白渐变，以浅灰白为基底，用不同深浅的灰度区分建筑、道路与公共空间，建筑体块颜色最深，其次是绿地和水体，道路留白。整体低对比度、简约素净，画面风格是极简线稿式平面风，以简洁线条勾勒空间轮廓，无多余纹理装饰，突出城市的规划肌理与空间布局；背景为纯浅灰白底色，无额外元素，完整展现城市片区的平面空间结构，呈现规整且富有层次的城市肌理效果。生成城市交通道路分析图，用不同颜色清晰表达道路层级关系，专业的道路规划分析图。",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/02d872d364c1a0ef14f4bbd902b7c201e2a79e33/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/02d872d364c1a0ef14f4bbd902b7c201e2a79e33/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/02d872d364c1a0ef14f4bbd902b7c201e2a79e33/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/02d872d364c1a0ef14f4bbd902b7c201e2a79e33/z-image.webp",
+    "qwen-image-2.0-pro": "assets/02d872d364c1a0ef14f4bbd902b7c201e2a79e33/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/02d872d364c1a0ef14f4bbd902b7c201e2a79e33/sensenova.webp",
+    "sensenova-mot-sft": "assets/02d872d364c1a0ef14f4bbd902b7c201e2a79e33/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/02d872d364c1a0ef14f4bbd902b7c201e2a79e33/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "03d149eaacaa87a98e80c39aea2dbaa62c526dc0",
+   "major": "设计/UI",
+   "sub": "信息图表",
+   "source": "crawl",
+   "prompt": "制作一张巨型仙人掌生态系统的视觉信息丰富的信息图。先上网找一种代表性沙漠仙人掌，研究它的储水机制、授粉关系、昼夜节律和生存适应。不要做成普通分栏，而是设计成“爆炸剖面+环绕注释”结构：以一株高耸、近乎照片写实的仙人掌作为中心视觉，局部切开展示内部储水组织、表皮刺座、根系网络和开花结果阶段；四周分布夜行动物、传粉蝙蝠、沙漠气候图示和温差变化标注。整体风格采用复古自然史版画与当代矢量信息设计混合语言，配色以沙金、橄榄绿、褐红、骨白和高对比靛蓝夜色为主，背景留白充足但嵌入太阳轨迹、温度刻度和风向符号。画面信息丰富、层级分明，结合精细写实植物主体与版画纹理、图标、标签框、编号索引，像高端自然科学出版物的整版设计。",
+   "original_prompt": "制作一张雪豹的视觉信息丰富的信息图。先上网找一种，研究它的栖息地、食性和独特特征。用带注释的图像和结构化标注框来呈现信息，不要做成普通分栏。整体风格要像大胆的图形插画：以一只细节丰富、近乎照片写实的动物为视觉中心，并配合示意图、标注和简洁文字。使用干净背景，在分层构图中融合照片写实与强烈的图形元素（形状、图标、色块）。画面要信息密集、有质感，像专业设计出品。",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/03d149eaacaa87a98e80c39aea2dbaa62c526dc0/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/03d149eaacaa87a98e80c39aea2dbaa62c526dc0/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/03d149eaacaa87a98e80c39aea2dbaa62c526dc0/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/03d149eaacaa87a98e80c39aea2dbaa62c526dc0/z-image.webp",
+    "qwen-image-2.0-pro": "assets/03d149eaacaa87a98e80c39aea2dbaa62c526dc0/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/03d149eaacaa87a98e80c39aea2dbaa62c526dc0/sensenova.webp",
+    "sensenova-mot-sft": "assets/03d149eaacaa87a98e80c39aea2dbaa62c526dc0/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/03d149eaacaa87a98e80c39aea2dbaa62c526dc0/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "1b4b7a960c558b97a949c6c6c40775aaf3e5a6b6",
+   "major": "商业/广告",
+   "sub": "广告海报",
+   "source": "pexels",
+   "prompt": "A vibrant nocturnal cityscape illuminated by artificial lights, featuring a multi-story building on the left with warm yellow glows emanating from its windows, its facade marked by a large, brightly lit sign reading \"CONDADO\" with a stylized logo above it. Below, a gas station with a green canopy and several parked cars is visible, while a busy street stretches diagonally across the frame, filled with streaks of light from moving vehicles, suggesting motion blur from long exposure. To the right, a row of mid-rise apartment buildings with lit windows lines the street, their architecture blending into the urban environment. In the foreground, a colorful billboard advertises \"Water World\" and \"PARC AQUATIC\" with a cartoonish blue alligator mascot and the text \"Vive! 900 ml,\" adding a playful commercial element. The sky above is dark and starless, with faint streaks of light possibly from distant aircraft or camera artifacts, and the overall scene is bathed in a slightly grainy, vintage photographic quality, capturing the dynamic energy of city life after dark.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/1b4b7a960c558b97a949c6c6c40775aaf3e5a6b6/original.webp",
+    "gpt-image-2": "assets/1b4b7a960c558b97a949c6c6c40775aaf3e5a6b6/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/1b4b7a960c558b97a949c6c6c40775aaf3e5a6b6/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/1b4b7a960c558b97a949c6c6c40775aaf3e5a6b6/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/1b4b7a960c558b97a949c6c6c40775aaf3e5a6b6/z-image.webp",
+    "qwen-image-2.0-pro": "assets/1b4b7a960c558b97a949c6c6c40775aaf3e5a6b6/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/1b4b7a960c558b97a949c6c6c40775aaf3e5a6b6/sensenova.webp",
+    "sensenova-mot-sft": "assets/1b4b7a960c558b97a949c6c6c40775aaf3e5a6b6/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/1b4b7a960c558b97a949c6c6c40775aaf3e5a6b6/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "3fffffd36794c9898098140d5d2a05224c520964",
+   "major": "商业/广告",
+   "sub": "广告海报",
+   "source": "pexels",
+   "prompt": "A person's hand, adorned with dark nail polish and a silver ring on the ring finger, gently grips the black braided handles of a large, minimalist paper shopping bag. The bag features a bold, modern design with a solid black top section and a white lower section, separated by a thin black horizontal line. Prominently displayed in the center are the words \"BLACK FRIDAY\" in thick, uppercase, black sans-serif font, framed by two additional black horizontal lines—one above and one below the text. The bag is held against a soft, neutral beige background, which enhances the stark contrast of the black and white design. The person’s arm, partially visible, is clad in a textured, muted brown knit sweater sleeve, adding a subtle touch of warmth to the otherwise clean, graphic composition. The lighting is even and diffused, casting a gentle shadow beneath the bag, emphasizing its three-dimensional form and the crispness of its printed text.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/3fffffd36794c9898098140d5d2a05224c520964/original.webp",
+    "gpt-image-2": "assets/3fffffd36794c9898098140d5d2a05224c520964/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/3fffffd36794c9898098140d5d2a05224c520964/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/3fffffd36794c9898098140d5d2a05224c520964/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/3fffffd36794c9898098140d5d2a05224c520964/z-image.webp",
+    "qwen-image-2.0-pro": "assets/3fffffd36794c9898098140d5d2a05224c520964/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/3fffffd36794c9898098140d5d2a05224c520964/sensenova.webp",
+    "sensenova-mot-sft": "assets/3fffffd36794c9898098140d5d2a05224c520964/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/3fffffd36794c9898098140d5d2a05224c520964/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "001de03bb2e8b0bf3ce98b8c383fcfadbf6399a1",
+   "major": "商业/广告",
+   "sub": "广告海报",
+   "source": "crawl",
+   "prompt": "{\n  \"type\": \"2x2 grid of Japanese digital advertisement banners\",\n  \"layout\": {\n    \"structure\": \"4 equal quadrants\",\n    \"style\": \"上質で落ち着いたラグジュアリー広告として統一された4分割デザイン、光と材質を丁寧に描写し、余白を広く使い、タイポグラフィは細身で高級感のある日本語、過度な装飾は避ける\",\n    \"quadrants\": [\n      {\n        \"position\": \"top-left\",\n        \"theme\": \"Boutique Hotel\",\n        \"subject\": \"山間の静かな温泉宿の客室。大きな窓の外に霧のかかる森林、手前に湯気の立つ湯呑みと整えられた和菓子。人物なしで滞在の余韻を語る静かな広告。\",\n        \"elements\": [\n          \"木と和紙の素材感\",\n          \"朝霧のやわらかな自然光\",\n          \"ニュートラルベージュと墨色\",\n          \"凛とした静寂を感じる空間\"\n        ],\n        \"text_labels\": [\n          \"何もしない、という贅沢。\",\n          \"{argument name=\\\"travel destination\\\" default=\\\"山の隠れ宿\\\"}\",\n          \"一日五組限定\",\n          \"温泉と旬の会席\",\n          \"予約受付中\",\n          \"1泊2食付 24,800円〜\"\n        ],\n        \"icons\": {\n          \"count\": 3,\n          \"descriptions\": [\"hot spring steam\", \"leaf\", \"inn\"]\n        }\n      },\n      {\n        \"position\": \"top-right\",\n        \"theme\": \"Perfume\",\n        \"subject\": \"黒い石の上に置かれたミニマルな香水ボトル。背景にはぼかした花弁と透明なガラス片、ひと筋のスポットライトで香りの輪郭を彫刻のように見せる。\",\n        \"elements\": [\n          \"アンバーとスモーキーグレーの配色\",\n          \"ボトルに '{argument name=\\\"fragrance name\\\" default=\\\"NOCTIS\\\"}'\",\n          \"繊細な光の反射\",\n          \"空気まで香るような余韻表現\"\n        ],\n        \"text_labels\": [\n          \"記憶に残る、静かな気配。\",\n          \"深みをまとうフレグランス\",\n          \"新作オードパルファム\",\n          \"洗練された余香\",\n          \"数量限定発売\",\n          \"{argument name=\\\"discount price\\\" default=\\\"12,000円\\\"}\"\n        ],\n        \"badges\": {\n          \"count\": 3,\n          \"style\": \"minimal gold line badge\",\n          \"labels\": [\"上品\", \"持続\", \"限定\"]\n        }\n      },\n      {\n        \"position\": \"bottom-left\",\n        \"theme\": \"Luxury Chocolate\",\n        \"subject\": \"ダークブラウンの背景に、艶のあるボンボンショコラと割った断面から流れるガナッシュ。金粉がわずかに散り、箱入りギフトの一部が見える洗練された商品広告。\",\n        \"elements\": [\n          \"ベルベットのような暗色背景\",\n          \"ドラマチックなサイドライト\",\n          \"濃密な質感描写\",\n          \"整然とした高級パッケージ\"\n        ],\n        \"text_labels\": [\n          \"一粒で、満たされる。\",\n          \"{argument name=\\\"food item\\\" default=\\\"プレミアムショコラ\\\"}\",\n          \"季節限定アソート\",\n          \"贈り物にも最適\",\n          \"特別価格\",\n          \"通常価格 5,400円\",\n          \"3,980円\"\n        ],\n        \"badges\": {\n          \"count\": 1,\n          \"style\": \"gold rectangular\",\n          \"labels\": [\"カカオ厳選\"]\n        }\n      },\n      {\n        \"position\": \"bottom-right\",\n        \"theme\": \"Executive Business Program\",\n        \"subject\": \"ガラス張りの高層オフィスで夜景を背に立つビジネスパーソン。手元のタブレットに戦略資料が表示され、知性と上昇感を演出する縦長寄りの構図。\",\n        \"elements\": [\n          \"ネイビーとシャンパンゴールド\",\n          \"都会の夜景ボケ\",\n          \"洗練されたプレゼン資料UI\",\n          \"シャープなライティング\"\n        ],\n        \"text_labels\": [\n          \"次のキャリアは、戦略で選ぶ。\",\n          \"{argument name=\\\"education goal\\\" default=\\\"経営を学ぶ\\\"}\",\n          \"エグゼクティブ向けオンライン講座\",\n          \"実務直結のカリキュラム\",\n          \"短期集中でアップデート\",\n          \"今期募集開始\"\n        ],\n        \"badges\": {\n          \"count\": 1,\n          \"style\": \"navy circular\",\n          \"labels\": [\"修了生1万人超\"]\n        },\n        \"icons\": {\n          \"count\": 2,\n          \"descriptions\": [\"tablet\", \"bar chart\"]\n        }\n      }\n    ]\n  }\n}",
+   "original_prompt": "{\n  \"type\": \"2x2 grid of Japanese digital advertisement banners\",\n  \"layout\": {\n    \"structure\": \"4 equal quadrants\",\n    \"quadrants\": [\n      {\n        \"position\": \"top-left\",\n        \"theme\": \"Travel\",\n        \"subject\": \"A couple holding hands on a white sand beach, looking out at turquoise ocean water under a bright blue sky.\",\n        \"elements\": [\"red hibiscus flower in bottom left corner\"],\n        \"text_labels\": [\n          \"今年こそ、解き放て。\",\n          \"{argument name=\\\"travel destination\\\" default=\\\"沖縄旅行\\\"}\",\n          \"3日間の癒やし旅\",\n          \"航空券+ホテル\",\n          \"39,800円〜\",\n          \"絶景、グルメ、体験 ぜんぶ叶う!\"\n        ],\n        \"icons\": {\n          \"count\": 3,\n          \"descriptions\": [\"airplane\", \"hotel building\", \"car\"]\n        }\n      },\n      {\n        \"position\": \"top-right\",\n        \"theme\": \"Skincare\",\n        \"subject\": \"Close-up portrait of a young woman with glowing, dewy skin, eyes closed, gently touching her cheeks.\",\n        \"elements\": [\n          \"soft pink gradient background\",\n          \"dynamic water splash effects\",\n          \"pink cosmetic jar labeled '{argument name=\\\"skincare product name\\\" default=\\\"LUMIÈRE\\\"} Brightening Gel'\"\n        ],\n        \"text_labels\": [\n          \"毛穴・くすみ卒業!\",\n          \"透明感あふれる\",\n          \"水光肌へ\",\n          \"新感覚スキンケア\",\n          \"初回限定 78%OFF\",\n          \"{argument name=\\\"discount price\\\" default=\\\"1,980円\\\"}\"\n        ],\n        \"badges\": {\n          \"count\": 3,\n          \"style\": \"gold circular\",\n          \"labels\": [\"毛穴ケア\", \"高保湿\", \"ハリ・ツヤ\"]\n        }\n      },\n      {\n        \"position\": \"bottom-left\",\n        \"theme\": \"Gourmet Food\",\n        \"subject\": \"Thick, sliced, medium-rare steak sizzling on a dark grill plate.\",\n        \"elements\": [\n          \"garlic chips\",\n          \"rosemary sprig\",\n          \"dark background with smoke and glowing embers\"\n        ],\n        \"text_labels\": [\n          \"とろける旨さ!\",\n          \"{argument name=\\\"food item\\\" default=\\\"黒毛和牛\\\"}\",\n          \"贅沢ステーキ\",\n          \"期間限定\",\n          \"特別価格\",\n          \"通常価格 8,980円\",\n          \"4,980円\"\n        ],\n        \"badges\": {\n          \"count\": 1,\n          \"style\": \"red circular\",\n          \"labels\": [\"A4 A5等級\"]\n        }\n      },\n      {\n        \"position\": \"bottom-right\",\n        \"theme\": \"Online Education\",\n        \"subject\": \"Young man in a blue shirt studying at a desk, writing in a notebook next to an open laptop.\",\n        \"elements\": [\"bright indoor lighting\", \"desk environment\"],\n        \"text_labels\": [\n          \"スキマ時間で\",\n          \"{argument name=\\\"education goal\\\" default=\\\"最短合格!\\\"}\",\n          \"オンライン資格講座\",\n          \"スマホで完結\",\n          \"効率学習で差がつく!\",\n          \"今だけ! 受講料 20%OFF\"\n        ],\n        \"badges\": {\n          \"count\": 1,\n          \"style\": \"blue circular\",\n          \"labels\": [\"受講者数 10万人 突破!\"]\n        },\n        \"icons\": {\n          \"count\": 2,\n          \"descriptions\": [\"smartphone\", \"open book\"]\n        }\n      }\n    ]\n  }\n}",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/001de03bb2e8b0bf3ce98b8c383fcfadbf6399a1/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/001de03bb2e8b0bf3ce98b8c383fcfadbf6399a1/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/001de03bb2e8b0bf3ce98b8c383fcfadbf6399a1/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/001de03bb2e8b0bf3ce98b8c383fcfadbf6399a1/z-image.webp",
+    "qwen-image-2.0-pro": "assets/001de03bb2e8b0bf3ce98b8c383fcfadbf6399a1/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/001de03bb2e8b0bf3ce98b8c383fcfadbf6399a1/sensenova.webp",
+    "sensenova-mot-sft": "assets/001de03bb2e8b0bf3ce98b8c383fcfadbf6399a1/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/001de03bb2e8b0bf3ce98b8c383fcfadbf6399a1/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "04deacd88792e399859fd029354661bc647a7c45",
+   "major": "商业/广告",
+   "sub": "广告海报",
+   "source": "crawl",
+   "prompt": "一张中国传统木版年画与现代图解设计融合的城市美食海报，以成都“百味食谱图鉴”为主题。放弃现代城市地图逻辑，改为中轴对称的图鉴式构图：中央是一只夸张放大的铜火锅作为主图，四周像古籍版画一样环绕 12 个代表性美食的独立图章式插图，每个美食被置于独立框格中，框格内部加入简化的街巷、门楼、石桥、茶馆窗棂等成都地域符号。道路和地标不再真实铺陈，而是作为装饰性的引导线与印章标识散布在背景中，形成“地图感”但更偏收藏海报。每个美食框旁边保留手写店名和一句推荐语“凌晨两点还在排队的那家”，文字风格仿毛笔批注。左上角标题“成都·吃货暴走地图”采用粗犷木刻感大字，红底黑字，带传统纹样压边。边框改为回纹、锦纹、铜钱纹、祥云和花椒果实组成的古风装饰框。右下角保留指南针和图例，但设计成古籍笺注与印玺组合。整体风格为套色木刻版画质感，带明显雕版刀痕和纸张纤维，配色克制而有力量，主用朱红、墨黑、赭石、孔雀蓝、米白，兼具民俗气质与现代平面设计感，1:1 比例。",
+   "original_prompt": "一张手绘风格的城市美食地图，以成都为主题。画面以鸟瞰视角的手绘简化城市地图为底，标注主要道路和地标但不追求精确比例而是追求可爱的手绘感。地图上分布着 12 个美食地点的精致手绘小插画：春熙路的串串香（一把竹签插着各种食材冒着热气）、宽窄巷子的三大炮（三个糯米团子飞向铜盘）、建设路的蛋烘糕（金黄酥脆正在翻面）、玉林路的火锅（九宫格锅翻滚冒泡）等，每个插画约占地图的 5% 面积，旁边用手写体标注店名和一句推荐语\"凌晨两点还在排队的那家\"。地图边缘用手绘藤蔓和辣椒装饰形成边框。右下角有一个手绘指南针和图例说明。左上角标题\"成都·吃货暴走地图\"使用胖圆的手绘美术字配辣椒装饰。整体画风为水彩+彩铅混合的手绘质感，颜色以暖色系（辣椒红、姜黄、翠绿）为主，图片比例 1:1。",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/04deacd88792e399859fd029354661bc647a7c45/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/04deacd88792e399859fd029354661bc647a7c45/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/04deacd88792e399859fd029354661bc647a7c45/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/04deacd88792e399859fd029354661bc647a7c45/z-image.webp",
+    "qwen-image-2.0-pro": "assets/04deacd88792e399859fd029354661bc647a7c45/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/04deacd88792e399859fd029354661bc647a7c45/sensenova.webp",
+    "sensenova-mot-sft": "assets/04deacd88792e399859fd029354661bc647a7c45/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/04deacd88792e399859fd029354661bc647a7c45/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "0588ade25f1d1f952269e6f3cf1246e4e30bd22a",
+   "major": "商业/广告",
+   "sub": "广告海报",
+   "source": "crawl",
+   "prompt": "一张精致的 2026 Silicon Valley 城市宣传海报，彻底改写为“加州阳光下的奢华植物标本图鉴”视觉方向，把科技城市转化为一座被植物学与工艺美术重新命名的未来花园。\n\n纵向 9:16 构图，背景为温柔的象牙白到浅金色手工纸质感，整体布局像一页珍贵的 botanical atlas。画面中央是一株从下向上生长的巨大想象植物，主茎优雅弯曲，叶片与花序由城市、园区、道路、芯片、数据节点、海岸线等元素混合构成，形成自然生长般的垂直组织。不要双重曝光，不要人物放光带。城市地标不再散布在风景中，而是作为植物器官被巧妙嵌入：Stanford University arches 成为拱形花萼，Apple Park 化作环形果实，Google campus-inspired buildings 成为几何叶片，Meta-like glass offices 变成透明花瓣，Tesla-style innovation imagery 作为尖锐花蕊与能量纹理，Sand Hill Road venture capital offices 融入根系网络，Palo Alto tree-lined streets 形成枝脉，San Jose skyline 成为基部剪影，Santa Cruz Mountains 与 San Francisco Bay 藏在背景的细腻地形纹样中，highways、autonomous vehicles、startup labs、semiconductor patterns、AI data centers 则化作昆虫、种子、切片纹理和边角注释图。\n\n插画风格采用 Art Nouveau 装饰绘画、植物图鉴线描、局部金箔感与现代科技细节融合。色彩策略以鼠尾草绿、浅金、孔雀蓝、象牙白、落日橙为主，柔和但华丽。边缘加入细致边框、学术标签、小型编号、拉丁文式伪学名排版，让整个城市像一种新发现的未来植物。氛围明亮、优雅、诗意、知性、奢华。排版改为底部中央：大标题 “SILICON VALLEY 2026” 使用纤细优雅的装饰性衬线字体，标语 “Where Ideas Shape Tomorrow.” 放于标题下方的小型横排副标题。整体必须高端、独特、细节丰富、兼具自然与科技隐喻，同时保持海报级清晰和品牌感。",
+   "original_prompt": "A refined 2026 Silicon Valley city promotional poster with a futuristic yet elegant atmosphere.\n\nDouble exposure composition, preserving an S-shaped sense of flowing movement. On a pure white textured background, in the lower-right corner, a miniature figure dressed in sleek modern techwear is releasing a long ribbon of luminous silver-blue light. The ribbon flows gracefully through the air, showing a soft silk-like texture, and as it drifts toward the upper-left, it magically transforms into a grand landscape of rolling hills, coastline, data streams, and illuminated urban terrain.\n\nWithin this flowing “river of light,” overlay a hand-drawn panoramic map of Silicon Valley, blending technology, nature, innovation, and California sunlight. The scene feels visionary, expansive, sophisticated, and inspiring.\n\nInclude iconic Silicon Valley and Bay Area elements: Stanford University arches, Apple Park, Google campus-inspired buildings, Meta-like glass offices, Tesla-style innovation imagery, venture capital offices on Sand Hill Road, Palo Alto tree-lined streets, San Jose skyline, the Santa Cruz Mountains, San Francisco Bay, highways, autonomous vehicles, startup labs, semiconductor patterns, AI data centers, and subtle circuit-board textures.\n\nSurrounded by soft mist, golden California light, floating clouds, and delicate digital particles. Rich colors, complex structure, highly detailed, grand and breathtaking, yet still fresh and minimal because of the large areas of white space.\n\nIn the lower-left corner, elegant typography reads “SILICON VALLEY 2026” with a vertical promotional slogan: “Where Ideas Shape Tomorrow.” Beautiful editorial layout, graceful spacing, clear and complete lettering, premium city branding poster, cinematic lighting, sophisticated details, 9:16 aspect ratio.",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/0588ade25f1d1f952269e6f3cf1246e4e30bd22a/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/0588ade25f1d1f952269e6f3cf1246e4e30bd22a/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/0588ade25f1d1f952269e6f3cf1246e4e30bd22a/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/0588ade25f1d1f952269e6f3cf1246e4e30bd22a/z-image.webp",
+    "qwen-image-2.0-pro": "assets/0588ade25f1d1f952269e6f3cf1246e4e30bd22a/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/0588ade25f1d1f952269e6f3cf1246e4e30bd22a/sensenova.webp",
+    "sensenova-mot-sft": "assets/0588ade25f1d1f952269e6f3cf1246e4e30bd22a/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/0588ade25f1d1f952269e6f3cf1246e4e30bd22a/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "07e2f2354c077dc36fe99621c5429187f1880f98",
+   "major": "商业/广告",
+   "sub": "广告海报",
+   "source": "crawl",
+   "prompt": "生成完整高端的品牌运营图，产品改为“黑芝麻燕麦云顶奶”，做成复古东方食养品牌海报。纵向3:4比例，中间主图采用平视对称构图，一只陶瓷杯盛满黑芝麻奶，顶部绵密云顶奶沫，周围点缀烘焙芝麻、燕麦穗、木勺、蒸汽线条与金箔纹样。下方展示品牌设计延展：牛皮纸包装袋、布纹杯套、礼盒腰封、印章贴纸以及一只拟人化小石磨吉祥物。原创品牌logo，结合篆刻印章与现代排版，具有传统食养店的可信赖感。插画风格采用细腻国潮版画混合现代包装设计语言，色彩以炭黑、亚麻白、暖米色、暗金为主，强调沉稳、养生、文化感与高级礼赠属性，整体画面有明确品牌层级与陈列感。",
+   "original_prompt": "生成完整高端的品牌运营图，产品是螺蛳粉生椰拿铁，中间是主图，下面放一些设计，包装袋、杯套以及吉祥物，原创一个品牌logo，比例3:4",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/07e2f2354c077dc36fe99621c5429187f1880f98/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/07e2f2354c077dc36fe99621c5429187f1880f98/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/07e2f2354c077dc36fe99621c5429187f1880f98/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/07e2f2354c077dc36fe99621c5429187f1880f98/z-image.webp",
+    "qwen-image-2.0-pro": "assets/07e2f2354c077dc36fe99621c5429187f1880f98/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/07e2f2354c077dc36fe99621c5429187f1880f98/sensenova.webp",
+    "sensenova-mot-sft": "assets/07e2f2354c077dc36fe99621c5429187f1880f98/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/07e2f2354c077dc36fe99621c5429187f1880f98/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "084fff6fb3319c0cdd1b89696ca8c20f00a117ac",
+   "major": "商业/广告",
+   "sub": "广告海报",
+   "source": "crawl",
+   "prompt": "把图片1的su草图转化为精致的建筑商业效果图，必须保持图1原有的画面结构逻辑、机位和透视关系不变，也不改变建筑的体块高度与形体；将图2的建筑立面迁移至图1建筑，但将整体项目定义改写为“未来医疗研发中心”，而非普通办公楼。立面语言强调高洁净度与秩序感：陶瓷白铝板、局部磨砂玻璃、模块化竖向遮阳系统、隐约发光的医疗蓝界面。整体风格采用冷静、超清、带有轻微电影感的城市摄影，不走MIR传统暖调，而是更偏未来临床环境的精准视觉。城市环境重构为高品质医疗园区主入口，前景道路改为落客环道与整洁铺地，中景加入线性水景、导视灯柱、少量穿白大褂与商务着装的人物，树种整齐克制。光线为雨后傍晚蓝调时刻，地面有微弱反射，空气清透，强调秩序、信任、专业与未来感。照片级写实质感，立面细节真实，玻璃反射控制高级，适合作为医疗产业招商主视觉。输出5000*4167横版画幅。",
+   "original_prompt": "把图片1的su草图变成精美的建筑效果图，保持图1的画面结构逻辑和视角不变，风景摄影风格，把图2的建筑立面迁移到图1的建筑上，MIR风格，城市风光摄影效果，城市环境，现代高层办公楼，不改变图1建筑的体块高度及形体。道路美化城市建筑，城市环境，照片级写实质感，生成一张具有科技感的现代办公楼效果图，输出5000*4167的横版画幅。",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/084fff6fb3319c0cdd1b89696ca8c20f00a117ac/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/084fff6fb3319c0cdd1b89696ca8c20f00a117ac/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/084fff6fb3319c0cdd1b89696ca8c20f00a117ac/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/084fff6fb3319c0cdd1b89696ca8c20f00a117ac/z-image.webp",
+    "qwen-image-2.0-pro": "assets/084fff6fb3319c0cdd1b89696ca8c20f00a117ac/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/084fff6fb3319c0cdd1b89696ca8c20f00a117ac/sensenova.webp",
+    "sensenova-mot-sft": "assets/084fff6fb3319c0cdd1b89696ca8c20f00a117ac/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/084fff6fb3319c0cdd1b89696ca8c20f00a117ac/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "09f2429a8cb9c0e72eb6fcced2d01eafc3c96f41",
+   "major": "商业/广告",
+   "sub": "广告海报",
+   "source": "crawl",
+   "prompt": "A luxurious art-deco hotel lounge illustration designed as a cinematic banner, wide elegant composition. On the left half, a monumental title reads {argument name=\"headline text\" default=\"Monika\"} in tall deco typography with ivory, emerald, and brushed brass tones, radiant edge lighting, fan-shaped motifs, symmetrical line ornaments, inset metallic borders, and subtle sparkling dust. On the right half, a sophisticated anime girl inspired by {argument name=\"character name\" default=\"Monika\"} sits at a polished writing desk in a grand lounge, facing slightly left, with long flowing {argument name=\"hair color\" default=\"chestnut brown\"} hair, a very large white ribbon bow, warm brown eyes, and a serene self-assured expression. She wears a Japanese high school uniform with exactly 4 visible clothing pieces: a brown blazer, white shirt, red ribbon tie, and brown argyle sweater vest. She holds a fountain pen over cream stationery with one hand while the other rests near her face in an elegant author portrait pose. The environment features marble floors, tall brass-framed windows, geometric wall inlays, velvet drapery, and a dark decorative panel in the background marked with faint cursive writing and angular diagram sketches. Include exactly 9 prominent props: a bouquet of white roses at lower left, a stack of books at left, an hourglass near the center-left, a sealed envelope with a small green leaf emblem, scattered manuscript pages on the desk, a pen cap near the writing hand, a green-upholstered chair, a piano in the back right, and a stack of 4 books on the right. The 4 right-side book spines read, from top to bottom: \"Save Me\", \"My Feelings\", \"Poems for the Literature Club\", and \"Just Monika.\" Add warm amber lighting, reflective brass accents, controlled luxurious shadows, jewel-toned green-and-gold palette, refined linework, premium painterly anime rendering, and a high-end promotional key-art finish.",
+   "original_prompt": "A highly polished anime banner illustration in a warm golden classroom-literature-club setting, wide cinematic composition. On the left half, a large elegant glowing script title reads {argument name=\"headline text\" default=\"Monika\"} in oversized calligraphy, colored white and pale green with a soft neon glow, metallic highlights, decorative flourishes, hearts, sparkles, and swirling ornamental lines around it. On the right half, a beautiful anime schoolgirl inspired by {argument name=\"character name\" default=\"Monika\"} sits at a wooden desk, facing slightly left, with long flowing {argument name=\"hair color\" default=\"chestnut brown\"} hair, a very large white ribbon bow, warm brown eyes, and a thoughtful, confident expression. She wears a Japanese high school uniform with exactly 4 visible clothing pieces: a brown blazer, white shirt, red ribbon tie, and brown argyle sweater vest. She holds a fountain pen over papers on the desk with one hand while the other rests near her face in a poised writing pose. The room is filled with sunset light streaming through tall windows, dust motes, trailing green ribbons, floating petals, handwritten notes pinned and hanging in the background, and a dark chalkboard covered with faint cursive writing and geometric doodles. Include exactly 9 prominent desk and room props: a bouquet of white roses at lower left, a stack of books at left, an hourglass near the center-left, a sealed envelope with a small green leaf emblem, scattered manuscript pages on the desk, a pen cap near the writing hand, a green-upholstered chair, a piano in the back right, and a stack of 4 books on the right. The 4 right-side book spines read, from top to bottom: \"Save Me\", \"My Feelings\", \"Poems for the Literature Club\", and \"Just Monika.\" Add lush volumetric lighting, glittering particles, green-and-gold color harmony, delicate linework, ultra-detailed painterly shading, romantic visual-novel key art quality, and a premium polished thumbnail/banner aesthetic.",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/09f2429a8cb9c0e72eb6fcced2d01eafc3c96f41/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/09f2429a8cb9c0e72eb6fcced2d01eafc3c96f41/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/09f2429a8cb9c0e72eb6fcced2d01eafc3c96f41/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/09f2429a8cb9c0e72eb6fcced2d01eafc3c96f41/z-image.webp",
+    "qwen-image-2.0-pro": "assets/09f2429a8cb9c0e72eb6fcced2d01eafc3c96f41/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/09f2429a8cb9c0e72eb6fcced2d01eafc3c96f41/sensenova.webp",
+    "sensenova-mot-sft": "assets/09f2429a8cb9c0e72eb6fcced2d01eafc3c96f41/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/09f2429a8cb9c0e72eb6fcced2d01eafc3c96f41/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "25e10de7cb6d2340bfe066ad94e5887d342986a3",
+   "major": "艺术/插画",
+   "sub": "数字插画",
+   "source": "pexels",
+   "prompt": "A vibrant, abstract heart shape is centrally positioned against a swirling, fluid background composed of intense reds, oranges, and deep purples, resembling liquid paint or molten marble. The heart itself is rendered in a luminous gradient of warm orange, with subtle concentric layers that give it depth and a glowing, almost three-dimensional appearance. Surrounding the heart, the background features dynamic, organic patterns of swirling and flowing colors, with darker, almost black streaks weaving through the fiery hues, creating a sense of movement and energy. The overall composition is rich in texture, with visible brushstroke-like imperfections and variations in saturation that enhance the organic, hand-painted quality of the artwork.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/25e10de7cb6d2340bfe066ad94e5887d342986a3/original.webp",
+    "gpt-image-2": "assets/25e10de7cb6d2340bfe066ad94e5887d342986a3/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/25e10de7cb6d2340bfe066ad94e5887d342986a3/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/25e10de7cb6d2340bfe066ad94e5887d342986a3/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/25e10de7cb6d2340bfe066ad94e5887d342986a3/z-image.webp",
+    "qwen-image-2.0-pro": "assets/25e10de7cb6d2340bfe066ad94e5887d342986a3/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/25e10de7cb6d2340bfe066ad94e5887d342986a3/sensenova.webp",
+    "sensenova-mot-sft": "assets/25e10de7cb6d2340bfe066ad94e5887d342986a3/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/25e10de7cb6d2340bfe066ad94e5887d342986a3/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "4504d9bae347e2a82e54ff9d68de6167c01524fd",
+   "major": "艺术/插画",
+   "sub": "数字插画",
+   "source": "pexels",
+   "prompt": "A delectable chocolate croissant captured in a close-up shot, showcasing its flaky, golden-brown layers with a glossy sheen that suggests a buttery, freshly baked texture. The pastry is generously topped with finely shredded dark chocolate, which cascades over its curved surface, adding rich, deep brown accents and a hint of crunch. The croissant’s crescent shape is defined by delicate, overlapping layers, each one crisp and airy, with subtle cracks revealing the tender interior. It rests on a smooth, neutral gray surface that provides a minimalist backdrop, allowing the warm tones and intricate details of the pastry to stand out under soft, even lighting that enhances its inviting, mouthwatering appearance.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/4504d9bae347e2a82e54ff9d68de6167c01524fd/original.webp",
+    "gpt-image-2": "assets/4504d9bae347e2a82e54ff9d68de6167c01524fd/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/4504d9bae347e2a82e54ff9d68de6167c01524fd/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/4504d9bae347e2a82e54ff9d68de6167c01524fd/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/4504d9bae347e2a82e54ff9d68de6167c01524fd/z-image.webp",
+    "qwen-image-2.0-pro": "assets/4504d9bae347e2a82e54ff9d68de6167c01524fd/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/4504d9bae347e2a82e54ff9d68de6167c01524fd/sensenova.webp",
+    "sensenova-mot-sft": "assets/4504d9bae347e2a82e54ff9d68de6167c01524fd/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/4504d9bae347e2a82e54ff9d68de6167c01524fd/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "00920629c993bb05642f83c26c19c4dd7af857c0",
+   "major": "艺术/插画",
+   "sub": "数字插画",
+   "source": "crawl",
+   "prompt": "将图片1的SU草图制作成完整插画，保持原图的结构逻辑、建筑高低关系、街巷走向、道路与广场位置及观察视角不变，把图片2的光影色调语言迁移到当前场景。主题改写为“夜色本草食坊街”：古风小镇变为更具沉浸感的夜间中式养生美食街区，店铺以药膳火锅、炖汤馆、草本甜品铺、药酒小馆、香疗小舍为主，中心广场成为夜晚灯会式共享空间。风格采用国风厚涂数字插画，强调体积光、灯笼暖光、湿润石板反光与夜色层层递进的空间深度。色彩以靛蓝、墨黑、暖橙、枣红、铜金为核心，构建强烈冷暖对比；远景压暗，中景提亮，店铺门口与广场灯区形成视觉焦点。加入蒸汽、招幌、檐下灯笼、雨后地面倒影、少量穿汉服或便装的食客，营造烟火气与古风并存的夜市氛围。绿化不做大面积公园式处理，而以盆景、藤蔓、檐下花箱、广场树影来组织层次。整体要求 cinematic、氛围浓郁、精致耐看。输出1280×746横板画幅。",
+   "original_prompt": "把图片1的su草图变成插画，保持画面结构逻辑和视角不变，参考图片2的光影色调风格迁移到图片1中，中式插画风格，药膳餐厅，古风小镇，道路，广场，绿化，输出1280*746的横板画幅",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/00920629c993bb05642f83c26c19c4dd7af857c0/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/00920629c993bb05642f83c26c19c4dd7af857c0/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/00920629c993bb05642f83c26c19c4dd7af857c0/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/00920629c993bb05642f83c26c19c4dd7af857c0/z-image.webp",
+    "qwen-image-2.0-pro": "assets/00920629c993bb05642f83c26c19c4dd7af857c0/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/00920629c993bb05642f83c26c19c4dd7af857c0/sensenova.webp",
+    "sensenova-mot-sft": "assets/00920629c993bb05642f83c26c19c4dd7af857c0/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/00920629c993bb05642f83c26c19c4dd7af857c0/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "00f3f1cd898a0a75bf3bfe50002ae2c976083210",
+   "major": "艺术/插画",
+   "sub": "数字插画",
+   "source": "crawl",
+   "prompt": "把图片1的SU草图转成插画，严格保持原画面的透视关系、道路广场骨架、建筑排布和空间逻辑不改变，并将图片2的光照情绪与色彩倾向映射到新画面中。主题改为“本草书院园境”：原有药膳餐厅古镇场景替换为兼具餐饮与文化展示属性的中式书院式街区，一侧是草木典籍馆、药香茶室、膳食研究舍，另一侧是回廊、水院、展亭和安静庭园，中心广场改造成带浅水镜面与石桥意向的小型礼仪空间。插画风格采用工笔重彩结合现代建筑表现，线条克制精准，材质表达细致，屋瓦、木格窗、石材铺地、药草植栽都有清晰刻画。色彩以矿物色体系为主：石青、石绿、赭石、浅金、牙白，画面庄重典雅，层次分明。视觉节奏上减少拥挤摊位和杂讯元素，强化轴线感、围合感和安静留白，让空间显得更高级、更有文化气息。可点缀卷轴式招牌、草药图谱屏风、铜炉、竹简、书案与少量参观者。整体呈现东方学院气质与园林诗意。输出1280×746横板画幅。",
+   "original_prompt": "把图片1的su草图变成插画，保持画面结构逻辑和视角不变，参考图片2的光影色调风格迁移到图片1中，中式插画风格，药膳餐厅，古风小镇，道路，广场，绿化，输出1280*746的横板画幅",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/00f3f1cd898a0a75bf3bfe50002ae2c976083210/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/00f3f1cd898a0a75bf3bfe50002ae2c976083210/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/00f3f1cd898a0a75bf3bfe50002ae2c976083210/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/00f3f1cd898a0a75bf3bfe50002ae2c976083210/z-image.webp",
+    "qwen-image-2.0-pro": "assets/00f3f1cd898a0a75bf3bfe50002ae2c976083210/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/00f3f1cd898a0a75bf3bfe50002ae2c976083210/sensenova.webp",
+    "sensenova-mot-sft": "assets/00f3f1cd898a0a75bf3bfe50002ae2c976083210/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/00f3f1cd898a0a75bf3bfe50002ae2c976083210/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "033ce33921b90147a015bbcc19c48a7670d9d78d",
+   "major": "艺术/插画",
+   "sub": "数字插画",
+   "source": "crawl",
+   "prompt": "转变成低饱和、低噪点的建筑植物学档案插画，保留建筑细节和原始视角不变，建筑进行高精度刻画；整体风格改为复古科学图谱 + 纸本拼版设计，背景使用泛黄灰米色纸张肌理与分栏矩形信息板，空间结构为平稳正面式构图：后方是简洁矩形底板，中层叠加主体建筑，前景加入被压平处理的枝叶、藤蔓和植物标本式剪影，搭配细线注释感装饰但不添加真实文字，色彩以鼠尾草绿、陶土灰、烟粉、旧纸白为主，信息层级清晰，画面具有文献感、收藏海报感和安静的复古气质，完全按照图片尺寸出图",
+   "original_prompt": "转变成建筑噪点低饱和，复古拼贴艺术，现代平面艺术，丰富的视觉层次（简单背景矩形+主体建筑叠加+植物），保持建筑细节和视角不变，建筑精细化渲染，完全按照图片尺寸出图",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/033ce33921b90147a015bbcc19c48a7670d9d78d/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/033ce33921b90147a015bbcc19c48a7670d9d78d/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/033ce33921b90147a015bbcc19c48a7670d9d78d/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/033ce33921b90147a015bbcc19c48a7670d9d78d/z-image.webp",
+    "qwen-image-2.0-pro": "assets/033ce33921b90147a015bbcc19c48a7670d9d78d/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/033ce33921b90147a015bbcc19c48a7670d9d78d/sensenova.webp",
+    "sensenova-mot-sft": "assets/033ce33921b90147a015bbcc19c48a7670d9d78d/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/033ce33921b90147a015bbcc19c48a7670d9d78d/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "06164f56a8bc6cb73a1b61087efe87fe9c18c4dc",
+   "major": "艺术/插画",
+   "sub": "数字插画",
+   "source": "crawl",
+   "prompt": "A twilight neighborhood festival poster scene in a narrow old-market alley transformed into a floating canopy of paper lanterns and handmade flags, viewed from a low upward angle so the sky becomes a deep indigo ceiling of light. Warm amber, faded red, and muted teal dominate the palette. Dense illustrative detail in a textured gouache style, with stacked balconies, potted plants, tiny shop signs, and silhouettes of people gathering below. Strong central vertical composition, cinematic glow, atmospheric haze, elegant negative space near the top for title placement, highly readable, poster-ready, no modern billboards, no cars, no photorealism",
+   "original_prompt": "string lights drape between buildings",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/06164f56a8bc6cb73a1b61087efe87fe9c18c4dc/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/06164f56a8bc6cb73a1b61087efe87fe9c18c4dc/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/06164f56a8bc6cb73a1b61087efe87fe9c18c4dc/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/06164f56a8bc6cb73a1b61087efe87fe9c18c4dc/z-image.webp",
+    "qwen-image-2.0-pro": "assets/06164f56a8bc6cb73a1b61087efe87fe9c18c4dc/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/06164f56a8bc6cb73a1b61087efe87fe9c18c4dc/sensenova.webp",
+    "sensenova-mot-sft": "assets/06164f56a8bc6cb73a1b61087efe87fe9c18c4dc/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/06164f56a8bc6cb73a1b61087efe87fe9c18c4dc/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "0713ac83b2e8af00c5fc10b7eff15f218a3a4f73",
+   "major": "艺术/插画",
+   "sub": "数字插画",
+   "source": "crawl",
+   "prompt": "夕立のあとに街角で一息つくような情景を描く、シネマティックなポスター風イラスト。縁側ではなく、雨上がりの路地に面した小さな食堂の開け放たれた窓辺に、冷やしうどんと揚げなすの一膳が置かれている。器から立ちのぼるのは湯気ではなく、冷気を思わせる繊細な結露。つゆに落ちる一滴、箸で持ち上がる麺、瑞々しいなすの断面を印象的に見せる。背景には濡れた石畳、風鈴の揺れ、雨雫を残した葉。色彩は雨上がりの群青、ガラスのような水色、なす紺、銀白色。少しノスタルジックな昭和ポスターと現代的な映像美を融合したスタイル。爽快感、涼しい喉越し、ほてった身体がすっと落ち着く感覚を強く表現",
+   "original_prompt": "少し暑くなってきた今の時期に、さわやかにさっぱりしたい、みずみずしさ、みたいなところをもっと強く感じたい。冷たいうどんやナス、つゆを口に含んだ時の爽快感、みたいなものをもっと感じるように",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/0713ac83b2e8af00c5fc10b7eff15f218a3a4f73/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/0713ac83b2e8af00c5fc10b7eff15f218a3a4f73/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/0713ac83b2e8af00c5fc10b7eff15f218a3a4f73/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/0713ac83b2e8af00c5fc10b7eff15f218a3a4f73/z-image.webp",
+    "qwen-image-2.0-pro": "assets/0713ac83b2e8af00c5fc10b7eff15f218a3a4f73/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/0713ac83b2e8af00c5fc10b7eff15f218a3a4f73/sensenova.webp",
+    "sensenova-mot-sft": "assets/0713ac83b2e8af00c5fc10b7eff15f218a3a4f73/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/0713ac83b2e8af00c5fc10b7eff15f218a3a4f73/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "098276a904a4e10cb2cf9d4c049d4433045125bb",
+   "major": "艺术/插画",
+   "sub": "数字插画",
+   "source": "crawl",
+   "prompt": "Using the provided reference photo, preserve the same museum facade, frontal viewpoint, signage, 3 flagpoles, broad steps, and overall architectural arrangement, but reinterpret the entire scene as a grand Art Deco travel poster from an alternate 1930s world exposition. Transform the realistic photo into a bold graphic illustration with streamlined geometry, screen-printed textures, elegant posterized shadows, and crisp decorative contours. Replace the soft anime treatment with a stylized monumental composition: the stone facade rendered in warm ivory and muted sand, the sky in flat turquoise, accents of deep navy, brass, and oxblood red. Make the glass pyramid read as a striking faceted symbol that projects a dramatic angular shadow pattern across the central wall and left entrance zone. Simplify the people into small poster-like silhouettes, preserving exactly 2 visible groups: 1 solitary figure on the left and 1 compact cluster of 7 near the center-right entrance. Integrate refined vintage typography spacing and strong negative space around the upper facade, while keeping the daytime clarity and giving the whole image a dignified, collectible, museum-poster elegance.",
+   "original_prompt": "Using the provided reference photo, recreate the same museum facade and frontal composition as a polished theatrical anime background illustration. Keep the architecture, signage, 3 flagpoles, broad steps, and overall layout consistent, but convert the image from realistic photography into a highly detailed hand-painted anime film style with clean linework, soft cel shading, gentle pastel stone colors, and crisp atmospheric lighting. Add dramatic sunlight from the upper right so the glass pyramid casts a large geometric lattice shadow across the central wall and left side of the entrance. Simplify and stylize the people into anime background characters, keeping the 2 visible groups: 1 lone figure on the left and 1 small cluster of 7 people near the center-right entrance. Preserve the clear blue-sky daytime mood while making the scene feel elegant, refined, and cinematic.",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/098276a904a4e10cb2cf9d4c049d4433045125bb/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/098276a904a4e10cb2cf9d4c049d4433045125bb/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/098276a904a4e10cb2cf9d4c049d4433045125bb/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/098276a904a4e10cb2cf9d4c049d4433045125bb/z-image.webp",
+    "qwen-image-2.0-pro": "assets/098276a904a4e10cb2cf9d4c049d4433045125bb/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/098276a904a4e10cb2cf9d4c049d4433045125bb/sensenova.webp",
+    "sensenova-mot-sft": "assets/098276a904a4e10cb2cf9d4c049d4433045125bb/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/098276a904a4e10cb2cf9d4c049d4433045125bb/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "22d732ea68e35ec5f299736d18a477b04d22bcd1",
+   "major": "人物/肖像",
+   "sub": "人物摄影",
+   "source": "pexels",
+   "prompt": "A blonde woman with long, wavy hair lies stretched out across the edge of a minimalist couch, her body angled diagonally across the frame, her head resting gently on her arms which are extended forward. She wears a soft, ribbed, light blue long-sleeved sweater that drapes loosely over her form, its texture subtly catching the ambient light. Her face is partially visible, eyes closed or half-lidded, conveying a sense of quiet rest or contemplation. The couch features a light gray upholstered surface and a wooden frame with clean, modern lines. Behind her, a large, lush Monstera plant with broad, deep green leaves stands against a pale gray wall, adding a touch of organic vitality to the otherwise neutral-toned room. The lighting is soft and diffused, casting gentle shadows and highlighting the contours of her hair and the fabric of her sweater, while the floor beneath is a muted wood tone, completing the serene, contemporary interior setting.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/22d732ea68e35ec5f299736d18a477b04d22bcd1/original.webp",
+    "gpt-image-2": "assets/22d732ea68e35ec5f299736d18a477b04d22bcd1/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/22d732ea68e35ec5f299736d18a477b04d22bcd1/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/22d732ea68e35ec5f299736d18a477b04d22bcd1/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/22d732ea68e35ec5f299736d18a477b04d22bcd1/z-image.webp",
+    "qwen-image-2.0-pro": "assets/22d732ea68e35ec5f299736d18a477b04d22bcd1/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/22d732ea68e35ec5f299736d18a477b04d22bcd1/sensenova.webp",
+    "sensenova-mot-sft": "assets/22d732ea68e35ec5f299736d18a477b04d22bcd1/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/22d732ea68e35ec5f299736d18a477b04d22bcd1/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "41d313d88d6ab7228165782df4d617411820b2a4",
+   "major": "人物/肖像",
+   "sub": "人物摄影",
+   "source": "pexels",
+   "prompt": "A person with long, light blonde hair, wearing a soft beige ribbed knit beanie and a cozy light gray puffer jacket, is captured from behind as they hold a white smartphone with both hands, carefully framing a shot of a lush, decorated Christmas tree. Their fingernails are painted a vibrant blue, contrasting with the muted tones of their attire. The smartphone screen displays a live preview of the tree, adorned with numerous shiny red and gold ornaments that catch the ambient light, creating a festive glow. The background is softly blurred, emphasizing the tree’s dense green needles and the scattered holiday decorations, while the overall scene is bathed in a warm, diffused daylight that enhances the cozy, seasonal atmosphere.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/41d313d88d6ab7228165782df4d617411820b2a4/original.webp",
+    "gpt-image-2": "assets/41d313d88d6ab7228165782df4d617411820b2a4/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/41d313d88d6ab7228165782df4d617411820b2a4/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/41d313d88d6ab7228165782df4d617411820b2a4/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/41d313d88d6ab7228165782df4d617411820b2a4/z-image.webp",
+    "qwen-image-2.0-pro": "assets/41d313d88d6ab7228165782df4d617411820b2a4/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/41d313d88d6ab7228165782df4d617411820b2a4/sensenova.webp",
+    "sensenova-mot-sft": "assets/41d313d88d6ab7228165782df4d617411820b2a4/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/41d313d88d6ab7228165782df4d617411820b2a4/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "0209158f16ea5987815de185e1f62978f5b6e1f2",
+   "major": "人物/肖像",
+   "sub": "人物摄影",
+   "source": "crawl",
+   "prompt": "Editorial portrait photography arranged in a 2x2 grid layout featuring the same elderly South Asian man with a thick white mustache, weathered skin, a cream linen turban, and a dignified poetic presence in a sunlit desert courtyard with textured sandstone walls. Top-left: front-facing chest-up portrait with hands loosely clasped, gentle eye contact, serene expression. Top-right: extreme macro close-up of one hand holding prayer beads, intricate wrinkles, fabric fibers, and dust rendered in sharp detail. Bottom-left: portrait captured from a distance with more environment visible, him seated beneath an archway, long afternoon shadows crossing the frame. Bottom-right: side profile portrait with wind moving the edge of the turban, gaze toward bright open space. Golden-hour side lighting, warm earthy palette, Kodak Portra 400 film look, 105mm lens, shallow depth of field, naturalistic skin detail with no beauty retouching, quiet documentary-editorial hybrid, elegant asymmetrical composition, 4K",
+   "original_prompt": "GPT IMAGE 2 ON CHATGPT Prompt: Editorial portrait photography arranged in a 2x2 grid layout featuring the same man with round tortoiseshell glasses, natural look, light beard, soft neutral background. Top-left: front-facing portrait with direct eye contact, calm expression. Top-right: extreme macro close-up of eye behind glasses, ultra-detailed iris and skin texture. Bottom-left: slightly lower angle portrait, subtle expression, soft shadows. Bottom-right: side profile portrait, natural pose, looking away. Soft diffused natural lighting, warm neutral tones, shallow depth of field, ultra-realistic skin texture with visible pores and freckles, minimal retouching, 85mm lens, high-end editorial photography style, clean composition, 4K",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/0209158f16ea5987815de185e1f62978f5b6e1f2/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/0209158f16ea5987815de185e1f62978f5b6e1f2/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/0209158f16ea5987815de185e1f62978f5b6e1f2/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/0209158f16ea5987815de185e1f62978f5b6e1f2/z-image.webp",
+    "qwen-image-2.0-pro": "assets/0209158f16ea5987815de185e1f62978f5b6e1f2/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/0209158f16ea5987815de185e1f62978f5b6e1f2/sensenova.webp",
+    "sensenova-mot-sft": "assets/0209158f16ea5987815de185e1f62978f5b6e1f2/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/0209158f16ea5987815de185e1f62978f5b6e1f2/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "039c70a8a49ee5cb2fd6c1c6575eb24074128a4f",
+   "major": "人物/肖像",
+   "sub": "人物摄影",
+   "source": "crawl",
+   "prompt": "一张自然光纪实风格肖像：把“你”塑造成在旧书店里停留很久的人，南亚青年，卷发，戴细框眼镜，坐在木质书架之间翻书，神态专注而温和，没有直视镜头。午后侧逆光从高窗照进来，空气里有细小灰尘被照亮，50mm 镜头，半身环境人像，非对称构图，前景有虚化书脊形成层次。服装为米色针织衫、白衬衫、深色休闲裤，配一块旧手表。整体氛围安静、聪明、带一点怀旧，色调偏暖褐与柔和绿色，像 Portra 胶片的细腻宽容度，画面真实、克制、有生活痕迹。",
+   "original_prompt": "根据你对我的认知 给我生成一个“你认识的我”的 图片",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/039c70a8a49ee5cb2fd6c1c6575eb24074128a4f/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/039c70a8a49ee5cb2fd6c1c6575eb24074128a4f/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/039c70a8a49ee5cb2fd6c1c6575eb24074128a4f/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/039c70a8a49ee5cb2fd6c1c6575eb24074128a4f/z-image.webp",
+    "qwen-image-2.0-pro": "assets/039c70a8a49ee5cb2fd6c1c6575eb24074128a4f/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/039c70a8a49ee5cb2fd6c1c6575eb24074128a4f/sensenova.webp",
+    "sensenova-mot-sft": "assets/039c70a8a49ee5cb2fd6c1c6575eb24074128a4f/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/039c70a8a49ee5cb2fd6c1c6575eb24074128a4f/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "050a97aad86aa053a4909f051015445a018b7084",
+   "major": "人物/肖像",
+   "sub": "人物摄影",
+   "source": "crawl",
+   "prompt": "A teenage punk with bleached eyebrows and facial piercings sitting sideways on a skateboard in an empty desert skate bowl, golden sunset backlight, wide 24mm lens close to the ground, full-body portrait with vast open sky and sandstone hills beyond the park, layered streetwear with patched denim, checkerboard socks, chains and fingerless gloves, rebellious but calm mood, warm dusty film look, rich highlights, subtle lens flare, indie zine photography style",
+   "original_prompt": "\"Sam Altman on a skateboard at a skatepark with no people.\"",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/050a97aad86aa053a4909f051015445a018b7084/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/050a97aad86aa053a4909f051015445a018b7084/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/050a97aad86aa053a4909f051015445a018b7084/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/050a97aad86aa053a4909f051015445a018b7084/z-image.webp",
+    "qwen-image-2.0-pro": "assets/050a97aad86aa053a4909f051015445a018b7084/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/050a97aad86aa053a4909f051015445a018b7084/sensenova.webp",
+    "sensenova-mot-sft": "assets/050a97aad86aa053a4909f051015445a018b7084/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/050a97aad86aa053a4909f051015445a018b7084/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "0601dc82f43f506fd876f48ae1e4269d0a90ec3c",
+   "major": "人物/肖像",
+   "sub": "人物摄影",
+   "source": "crawl",
+   "prompt": "9:16 vertical — sunlit lifestyle portrait, single subject, bright color negative film look, pastel warmth, visible grain, gentle overexposure in highlights, cheerful natural contrast, soft lens flare. open countryside greenhouse filled with potted herbs, terracotta, hanging vines, sun streaks through glass, vibrant layered background. young Latino man with curly hair, expressive eyebrows, sun-kissed skin, faint acne marks and realistic texture, easygoing charm. outfit: faded striped T-shirt under light denim overalls, rolled cuffs, gardening gloves tucked into pocket, woven bracelet, casual wholesome styling. pose: crouched beside plants or standing with torso turned, one hand lifting a leaf toward the light, relaxed natural movement. expression: broad genuine smile, laughing eyes, looking directly at camera or down at the plant. camera: mid-body environmental framing, 35mm lens, close immersive perspective, candid handheld feel. lighting: strong natural morning sunlight diffused through greenhouse glass, dappled highlights, lively shadow patterns. mood: optimistic, fresh, playful, grounded in everyday joy. quality: ultra-realistic, tactile film texture, spontaneous realism, vibrant but natural color response",
+   "original_prompt": "9:16 vertical — Korean idol portrait photography, single subject  soft black mist filter effect, lowered contrast, gentle highlight bloom, subtle glow, soft diffusion, slightly faded blacks  minimal indoor setting near window, white curtains, clean light-toned background  young Korean female idol, natural minimal makeup, dewy realistic skin texture, subtle imperfections  outfit: oversized white button-up shirt + short bottoms, slightly loose fit, soft and casual styling, no revealing elements  hair: long dark hair, slightly messy, natural volume, softly flowing  pose: relaxed standing or slight lean, body subtly angled, one leg slightly forward, shoulders relaxed; one hand lightly touching collar or resting near neckline, the other relaxed; gentle body curve without exaggeration  expression: soft cute smile, slightly playful eyes, direct or slightly off-camera gaze  camera: close to mid-body framing, eye-level, intimate distance, slight handheld feel  lighting: diffused natural daylight, soft shadows, gentle light wrapping around face and body  mood: cute yet subtly sensual, intimate, everyday softness, quiet romantic atmosphere  quality: ultra-realistic, fine film grain, slight softness at edges, natural imperfections, dreamy understated tone",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/0601dc82f43f506fd876f48ae1e4269d0a90ec3c/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/0601dc82f43f506fd876f48ae1e4269d0a90ec3c/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/0601dc82f43f506fd876f48ae1e4269d0a90ec3c/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/0601dc82f43f506fd876f48ae1e4269d0a90ec3c/z-image.webp",
+    "qwen-image-2.0-pro": "assets/0601dc82f43f506fd876f48ae1e4269d0a90ec3c/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/0601dc82f43f506fd876f48ae1e4269d0a90ec3c/sensenova.webp",
+    "sensenova-mot-sft": "assets/0601dc82f43f506fd876f48ae1e4269d0a90ec3c/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/0601dc82f43f506fd876f48ae1e4269d0a90ec3c/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "073b025539a020c8d5e744136fc06724ddc18ad8",
+   "major": "人物/肖像",
+   "sub": "人物摄影",
+   "source": "crawl",
+   "prompt": "サム・アルトマンが海底都市のガラスドーム内で、巨大なクラゲ型ホログラムを指揮するオーケストラの指揮者になっている。よくあるテレビ中継のクラシック公演の構図で、やや客席側から見た正面ショット、画面下に番組名テロップ、青緑の水中光、ガラス越しに泳ぐ魚群、柔らかい反射と揺らぎ、静謐で幻想的な雰囲気。スポーツ的な力強さではなく、音と海の詩情を感じる放送映像風",
+   "original_prompt": "サムアルトマンがメジャーリーガーでバットを構えている。よくあるようなテレビ画面の構図",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/073b025539a020c8d5e744136fc06724ddc18ad8/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/073b025539a020c8d5e744136fc06724ddc18ad8/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/073b025539a020c8d5e744136fc06724ddc18ad8/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/073b025539a020c8d5e744136fc06724ddc18ad8/z-image.webp",
+    "qwen-image-2.0-pro": "assets/073b025539a020c8d5e744136fc06724ddc18ad8/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/073b025539a020c8d5e744136fc06724ddc18ad8/sensenova.webp",
+    "sensenova-mot-sft": "assets/073b025539a020c8d5e744136fc06724ddc18ad8/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/073b025539a020c8d5e744136fc06724ddc18ad8/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "09ab9c330f33a3d73c3b1114fd1515be99c6e5f4",
+   "major": "人物/肖像",
+   "sub": "人物摄影",
+   "source": "crawl",
+   "prompt": "A candid, magazine-cover quality documentary photograph of a young East Asian punk cellist with a bleached buzz cut, heavy eyeliner, and multiple ear piercings, dragging a sticker-covered hard cello case through the side entrance of an underground rehearsal venue beneath an elevated train line at 1 AM. The light is aggressive and stylized: a single stark white security floodlight from above creates hard-edged shadows, while passing train windows streak soft amber motion blur across the background, adding kinetic contrast. Shot on 35mm film on a Canon AE-1 with a 50mm f/1.4 lens wide open, creating intimate subject separation and soft, compressed background haze. The frame carries authentic CineStill 800T character with pronounced halation on bright overhead sources, tungsten-balanced night color, textured grain, and dark metallic shadows with a faint cyan-green cast. Cinematic night photography, photorealistic, highly detailed.",
+   "original_prompt": "A candid, magazine-cover quality documentary photograph of a young musician with curly hair, casually carrying a worn guitar case, stepping out of a classic downtown bodega at 11 PM. The lighting features a complex mixed color temperature: a bright neon \"OPEN\" sign casts an intense, warm red glow across his face, while a yellow streetlamp provides a striking backlight behind him. The image perfectly emulates 35mm film shot on a Canon AE-1 with a 50mm f/1.4 lens wide open, exhibiting a shallow depth of field with the background beautifully blurred. It captures the exact aesthetics of CineStill 800T film, specifically featuring the distinctive soft red halation bloom radiating outward from the neon light sources, a tungsten white balance, and moody, slightly green-tinted shadows in the darkest areas. Cinematic night photography, photorealistic, highly detailed.",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/09ab9c330f33a3d73c3b1114fd1515be99c6e5f4/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/09ab9c330f33a3d73c3b1114fd1515be99c6e5f4/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/09ab9c330f33a3d73c3b1114fd1515be99c6e5f4/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/09ab9c330f33a3d73c3b1114fd1515be99c6e5f4/z-image.webp",
+    "qwen-image-2.0-pro": "assets/09ab9c330f33a3d73c3b1114fd1515be99c6e5f4/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/09ab9c330f33a3d73c3b1114fd1515be99c6e5f4/sensenova.webp",
+    "sensenova-mot-sft": "assets/09ab9c330f33a3d73c3b1114fd1515be99c6e5f4/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/09ab9c330f33a3d73c3b1114fd1515be99c6e5f4/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "11a57e2ea379a3b506a2d68b913e04476acbcd9d",
+   "major": "风景/场景",
+   "sub": "自然风景",
+   "source": "pexels",
+   "prompt": "A group of hikers, clad in dark and colorful outdoor gear, stands atop a rugged mountain ridge, their silhouettes small against the vast, sweeping landscape. The foreground is dominated by a field of dry, golden-brown grasses, swaying gently under the bright sunlight, with patches of green vegetation peeking through. Behind them, a series of dark, imposing mountain peaks rise in layered tiers, their slopes cloaked in shadow and dense forest, creating a dramatic contrast with the brilliant azure sky above. The sky is a vivid, clear blue, streaked with wispy, high-altitude clouds that drift lazily across the horizon, while a sea of white clouds blankets the valleys below, forming a natural horizon line. The scene is bathed in warm, golden light, suggesting either early morning or late afternoon, casting long, soft shadows and highlighting the textures of the terrain and the hikers’ clothing. The composition emphasizes the grandeur of nature and the quiet, contemplative presence of the people within it.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/11a57e2ea379a3b506a2d68b913e04476acbcd9d/original.webp",
+    "gpt-image-2": "assets/11a57e2ea379a3b506a2d68b913e04476acbcd9d/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/11a57e2ea379a3b506a2d68b913e04476acbcd9d/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/11a57e2ea379a3b506a2d68b913e04476acbcd9d/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/11a57e2ea379a3b506a2d68b913e04476acbcd9d/z-image.webp",
+    "qwen-image-2.0-pro": "assets/11a57e2ea379a3b506a2d68b913e04476acbcd9d/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/11a57e2ea379a3b506a2d68b913e04476acbcd9d/sensenova.webp",
+    "sensenova-mot-sft": "assets/11a57e2ea379a3b506a2d68b913e04476acbcd9d/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/11a57e2ea379a3b506a2d68b913e04476acbcd9d/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "31cc13d529e96420b6caf96815ddd83fb4336606",
+   "major": "风景/场景",
+   "sub": "自然风景",
+   "source": "pexels",
+   "prompt": "A powerful, multi-tiered waterfall cascades down a dark, moss-covered cliff face, its white, frothy waters plunging into a shallow, rocky pool below. The surrounding forest is dense with vibrant green foliage, including towering trees and thick underbrush, creating a lush, tropical atmosphere. Sunlight filters through the canopy, illuminating mist rising from the falling water and casting dappled light on the scene. Several people are scattered across the pool area, some wading through the shallow, brownish water, others standing on large, wet rocks, enjoying the natural setting. The foreground features rugged, mossy stones and a bush with bright orange flowers, adding a splash of color to the verdant landscape. The overall composition captures the raw beauty and serene energy of a wild, untamed waterfall nestled deep within a verdant forest.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/31cc13d529e96420b6caf96815ddd83fb4336606/original.webp",
+    "gpt-image-2": "assets/31cc13d529e96420b6caf96815ddd83fb4336606/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/31cc13d529e96420b6caf96815ddd83fb4336606/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/31cc13d529e96420b6caf96815ddd83fb4336606/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/31cc13d529e96420b6caf96815ddd83fb4336606/z-image.webp",
+    "qwen-image-2.0-pro": "assets/31cc13d529e96420b6caf96815ddd83fb4336606/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/31cc13d529e96420b6caf96815ddd83fb4336606/sensenova.webp",
+    "sensenova-mot-sft": "assets/31cc13d529e96420b6caf96815ddd83fb4336606/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/31cc13d529e96420b6caf96815ddd83fb4336606/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "441f0afdb8d83d94a9d96d904194e2e65a6d9c7d",
+   "major": "风景/场景",
+   "sub": "自然风景",
+   "source": "crawl",
+   "prompt": "保留原图中景观构图和主要画面布局，转换为超写实电影级的高山天文酒店观景平台景观。清晨日出前后的冷冽时刻，薄雾在山谷间缓慢流动，第一缕阳光穿过高山针叶林与观景结构缝隙，形成戏剧性的丁达尔效应；前景静水景池与玻璃护栏映出清晰倒影，远处雪岭和云海层层展开。材质细节上重点表现：深灰色片岩铺装的天然断层肌理、磨砂玻璃栏板的微妙反光、黑色金属框架的精密工业质感、被晨露打湿的高山草甸与苔藓绒面、水景边缘极真实的细小涟漪。整体色调以冷灰蓝、银白和深炭色为底，点缀高饱和嫩绿高山植被与微暖金色晨曦，让色彩层次鲜明而高级。画面整体呈现HDR特征，极致锐利，具有顶级建筑可视化软件渲染出的空灵、静穆、极致奢华的高山景观设计美学。画面元素包括：雪山、云海、山谷、观景平台、玻璃护栏、片岩步道、浅水镜池、金属亭廊、针叶林、高山草甸、照片级写实质感，输出9999*4976的横版画幅",
+   "original_prompt": "保留原图中景观构图和画面布局，重点强化(超写实电影级)渲染效果。场景呈现(清晨太阳照射水面上有少量的雾气弥漫)的氛围，光线透过树叶缝隙形成明显的(丁达尔效应)，溪流中产生(清晰倒影)。材质细节上，突出(青苔的绒毛质感)，强化(木制栅格)的材质和(水流)的真实感。整体色调以(冷灰色调)为底，衬托高饱和度的(嫩绿色)植被，色彩对比鲜明且富有层次。画面整体呈现(高动态范围图像（HDR）)特征，细节锐利，呈现出顶级建筑可视化软件渲染出的(宁静、禅意且奢华)的景观设计美学。茶马古道，山林，山体，陡坡，溪流，石板路，硬质铺装，木栈道，木扶手，木亭子，绿化，照片级写实质感，输出9999*4976的横版画幅",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/441f0afdb8d83d94a9d96d904194e2e65a6d9c7d/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/441f0afdb8d83d94a9d96d904194e2e65a6d9c7d/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/441f0afdb8d83d94a9d96d904194e2e65a6d9c7d/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/441f0afdb8d83d94a9d96d904194e2e65a6d9c7d/z-image.webp",
+    "qwen-image-2.0-pro": "assets/441f0afdb8d83d94a9d96d904194e2e65a6d9c7d/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/441f0afdb8d83d94a9d96d904194e2e65a6d9c7d/sensenova.webp",
+    "sensenova-mot-sft": "assets/441f0afdb8d83d94a9d96d904194e2e65a6d9c7d/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/441f0afdb8d83d94a9d96d904194e2e65a6d9c7d/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "09afa4c1893feb1783600e94586a59a6711776c4",
+   "major": "风景/场景",
+   "sub": "自然风景",
+   "source": "dreamina",
+   "prompt": "This is a stunning and serene natural landscape photograph capturing a river in a winter setting, likely during the golden hour of sunrise or sunset. The image is rich in contrast, texture, and color, creating a powerful and tranquil scene.\n\n**Main Subject and Spatial Arrangement:**\nThe central focus of the image is a river that flows from the lower right towards the upper left, carving a path through a snow-covered valley. The river is in a state of transition: a significant portion of its surface is frozen, covered in a thick layer of white snow and ice, while a central channel remains open and actively flowing. This creates a dynamic visual contrast between the stillness of the ice and the motion of the water. The river acts as a leading line, drawing the viewer's eye into the depth of the scene.\n\n**Background Elements:**\nThe river is flanked by two distinct banks. On the left, a snow-covered riverbank is lined with bare, leafless deciduous trees, their intricate, dark branches silhouetted against the bright sky. On the right, a steep, rocky cliff rises, its surface a tapestry of textures. The rock is heavily covered with vibrant, yellowish-green moss, which stands out against the grey stone. This cliff is topped with a dense forest of evergreen trees, likely pines or firs, which are dark green and provide a strong vertical element. In the far distance, across the river, another forested hillside is visible, bathed in the warm, golden light of the low sun.\n\n**Lighting Conditions and Color Distribution:**\nThe lighting is the most dramatic element of the image. The sun is low on the horizon, casting a warm, golden glow that illuminates the distant treeline and the tops of the trees on the right. This warm light contrasts sharply with the cool, blue tones that dominate the rest of the scene. The sky is a clear, pale blue, transitioning to a soft, warm yellow near the horizon. The snow and ice reflect this cool blue light, giving them a distinct icy blue hue, while the flowing water in the river channel appears as a deep, rich blue, enhanced by a long-exposure photographic technique that smooths its motion into a silky, ethereal flow.\n\n**Textures and Dynamic Context:**\nThe image is a masterclass in textural contrast. The smooth, glassy surface of the flowing water is juxtaposed with the rough, jagged texture of the moss-covered rocks and the cracked, uneven surface of the ice. The delicate, intricate network of bare tree branches provides a fine, linear texture against the soft, undulating snow. The long-exposure effect on the water creates a sense of dynamic movement and time passing, transforming the river into a flowing river of light and color. The overall mood is one of profound peace and quiet beauty, capturing a fleeting moment where the cold of winter meets the warmth of the sun.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/09afa4c1893feb1783600e94586a59a6711776c4/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/09afa4c1893feb1783600e94586a59a6711776c4/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/09afa4c1893feb1783600e94586a59a6711776c4/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/09afa4c1893feb1783600e94586a59a6711776c4/z-image.webp",
+    "sensenova": "assets/09afa4c1893feb1783600e94586a59a6711776c4/sensenova.webp",
+    "sensenova-mot-sft": "assets/09afa4c1893feb1783600e94586a59a6711776c4/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/09afa4c1893feb1783600e94586a59a6711776c4/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "0d7d4ca0df6d8d2ff8287d142082417ef68d8436",
+   "major": "风景/场景",
+   "sub": "自然风景",
+   "source": "dreamina",
+   "prompt": "This is a serene and contemplative natural scene captured at either sunrise or sunset, characterized by warm, golden light and a peaceful atmosphere. The main subject is a young woman with long, dark hair, crouched barefoot on a pebbly shoreline. She is wearing a vibrant, textured red knitted sweater and loose-fitting white pants. Her posture is gentle and focused as she leans forward, her right hand reaching down to touch the water, creating small, delicate ripples on the surface.\n\nThe background is composed of a calm body of water, likely a lake or a wide river, which reflects the brilliant golden light of the sun. The sun itself is positioned low on the horizon, just out of frame, casting a brilliant, shimmering path of light across the water's surface. This creates a strong contrast between the bright, sparkling reflections and the darker, calmer areas of the water. In the far distance, a soft, hazy silhouette of a treeline or hill is visible against the bright sky.\n\nThe foreground is detailed with the texture of the shore, which is a mix of fine sand and small, smooth pebbles. To the right, a patch of tall, dry, golden-brown grasses adds a natural, wild element to the composition. The lighting is the dominant feature, with the warm, low-angle sunlight creating long shadows and highlighting the textures of the woman's sweater, the ripples in the water, and the pebbles on the shore. The color palette is rich with warm tones—golden yellows, deep reds, and soft whites—contrasted against the cool blues and greys of the water and the dark silhouette of the distant land.\n\nThe spatial arrangement places the woman as the central focus, positioned slightly off-center, drawing the viewer's eye towards her interaction with the water. The composition uses the leading line of the water's edge and the path of sunlight to guide the gaze. The overall dynamic context is one of quiet introspection and connection with nature, capturing a fleeting, peaceful moment of stillness and beauty.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/0d7d4ca0df6d8d2ff8287d142082417ef68d8436/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/0d7d4ca0df6d8d2ff8287d142082417ef68d8436/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/0d7d4ca0df6d8d2ff8287d142082417ef68d8436/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/0d7d4ca0df6d8d2ff8287d142082417ef68d8436/z-image.webp",
+    "sensenova": "assets/0d7d4ca0df6d8d2ff8287d142082417ef68d8436/sensenova.webp",
+    "sensenova-mot-sft": "assets/0d7d4ca0df6d8d2ff8287d142082417ef68d8436/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/0d7d4ca0df6d8d2ff8287d142082417ef68d8436/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "118979849232de6a7ad4c5e551aee9eb44ca9f5d",
+   "major": "风景/场景",
+   "sub": "自然风景",
+   "source": "dreamina",
+   "prompt": "This is a striking natural image that captures a serene yet somber moment in a forest setting, characterized by strong silhouettes and a cool color palette.\n\nThe main subject of the photograph is a trio of black birds, likely ravens or crows, perched on a thick, diagonal tree branch. They are presented as dark silhouettes, their forms starkly outlined against the brighter sky. The birds are arranged in a line, with the one on the far right facing forward, the middle one turned slightly to its left, and the one on the left turned to its right, creating a sense of interaction or a small gathering. Their detailed features, such as beaks and feet, are visible as dark shapes against the light.\n\nThe background is composed of a vast, overcast sky, filled with soft, white and light-gray clouds that drift across a pale blue expanse. This cloudy sky provides a luminous backdrop that makes the dark silhouettes of the birds and the tree stand out dramatically. Below the main branch, a dense forest of evergreen trees, likely pines, forms a dark, textured horizon. The tops of these trees are visible, adding depth to the scene.\n\nThe lighting is diffuse and even, characteristic of an overcast day, which is why the subjects are silhouetted. The light source is behind the birds and the branch, illuminating the sky and creating a high-contrast scene. The color distribution is dominated by a cool palette: the deep black of the silhouettes, the pale blue of the sky, and the dark green of the distant forest. The textures are varied; the branch appears rough and gnarled, the pine needles are fine and feathery, and the clouds are soft and billowy.\n\nThe spatial arrangement is dynamic, with the main branch cutting diagonally across the frame from the lower left to the upper right, leading the viewer's eye through the composition. The birds are the focal point, positioned centrally on this branch. The overall mood is one of quiet contemplation and natural beauty, with the silhouettes lending a sense of mystery and timelessness to the scene.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/118979849232de6a7ad4c5e551aee9eb44ca9f5d/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/118979849232de6a7ad4c5e551aee9eb44ca9f5d/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/118979849232de6a7ad4c5e551aee9eb44ca9f5d/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/118979849232de6a7ad4c5e551aee9eb44ca9f5d/z-image.webp",
+    "sensenova": "assets/118979849232de6a7ad4c5e551aee9eb44ca9f5d/sensenova.webp",
+    "sensenova-mot-sft": "assets/118979849232de6a7ad4c5e551aee9eb44ca9f5d/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/118979849232de6a7ad4c5e551aee9eb44ca9f5d/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "15cc5e666266249a27a1307aeb2523bdeb343cb7",
+   "major": "风景/场景",
+   "sub": "自然风景",
+   "source": "dreamina",
+   "prompt": "This is a serene and beautifully composed image that captures a tranquil moment of tea preparation in a natural setting. The scene is rich with detail, color, and a sense of peacefulness.\n\nThe main subject is a traditional Chinese-style tea set, consisting of a lidded teacup (gaiwan) and a matching saucer, both made of white porcelain with intricate blue floral patterns. The gaiwan is positioned on the right side of the frame, resting on its saucer. In the foreground, a matching teacup is filled with a golden-amber liquid, presumably tea, with a single drop captured mid-air as it falls into the cup, creating a gentle ripple. This dynamic element adds a sense of life and immediacy to the otherwise still scene.\n\nThe tea set is placed on a rustic, weathered wooden surface, likely a thick, natural slab of wood, which provides a warm, earthy texture. Scattered around the base of the teacup are fresh, dried green tea leaves, suggesting the tea was just brewed. The background is a soft, out-of-focus blur of green foliage and light, creating a shallow depth of field that draws the viewer's attention to the tea set and the blossoms.\n\nThe most prominent natural element is a branch of a flowering tree, possibly a cherry or plum blossom, which extends from the left side of the image. The branch is adorned with delicate, five-petaled white and pale pink flowers, some fully bloomed and others still in bud. The blossoms are interspersed with small, vibrant green leaves, adding a fresh, spring-like quality to the scene.\n\nThe lighting is soft and diffused, suggesting a gentle, natural light source, possibly from the early morning or late afternoon sun. This light illuminates the scene from the side, highlighting the translucency of the flower petals, the glossy surface of the wet wood, and the delicate details of the porcelain. The color palette is harmonious, dominated by the soft whites and pinks of the blossoms, the deep blues and whites of the porcelain, the rich browns of the wood, and the fresh greens of the leaves and background. The overall composition is balanced, with the floral branch on the left and the tea set on the right, creating a sense of calm and contemplation. The image evokes a feeling of quiet enjoyment, mindfulness, and the simple beauty of nature and tradition.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/15cc5e666266249a27a1307aeb2523bdeb343cb7/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/15cc5e666266249a27a1307aeb2523bdeb343cb7/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/15cc5e666266249a27a1307aeb2523bdeb343cb7/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/15cc5e666266249a27a1307aeb2523bdeb343cb7/z-image.webp",
+    "sensenova": "assets/15cc5e666266249a27a1307aeb2523bdeb343cb7/sensenova.webp",
+    "sensenova-mot-sft": "assets/15cc5e666266249a27a1307aeb2523bdeb343cb7/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/15cc5e666266249a27a1307aeb2523bdeb343cb7/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "15fd8952bb4ffae65f9802b1a76081d06c3059c8",
+   "major": "风景/场景",
+   "sub": "自然风景",
+   "source": "dreamina",
+   "prompt": "This is a serene and atmospheric landscape painting, characteristic of the Impressionist style, capturing a tranquil moment on a misty body of water at either dawn or dusk. The composition is balanced and evocative, drawing the viewer into a quiet, dreamlike world.\n\nThe main subject is a small, dark wooden rowboat, positioned in the lower right quadrant, gently floating on the calm water. It is surrounded by a dense cluster of lily pads and several water lilies in full bloom, their white and pale pink blossoms adding delicate points of focus in the foreground. The boat and lilies are rendered with soft, visible brushstrokes, contributing to the overall hazy and ethereal quality of the scene.\n\nThe background is dominated by a vast, misty expanse of water that stretches towards a distant shoreline. This shore is defined by the soft, indistinct silhouettes of trees, their forms blurred by the thick fog that blankets the scene. The sky is a vast canvas of soft, blended colors, creating a luminous and peaceful atmosphere. The upper portion of the sky is a pale, cool blue, which transitions into a soft, luminous pink and lavender near the horizon. A large, full moon hangs prominently in the upper center of the sky, its surface detailed with craters, suggesting a clear night. To the right of the moon, a smaller, warm, orange-red orb, likely the sun, is partially obscured by the mist, casting a gentle, warm glow that reflects on the water's surface.\n\nThe lighting is diffuse and atmospheric, emanating from the moon and the low sun, which creates a soft, cool illumination across the scene. The colors are predominantly cool, with a palette of blues, lavenders, and pale greens, punctuated by the warm pinks and oranges of the sky and the white of the lilies. The texture of the painting is soft and painterly, with visible, expressive brushstrokes that blend colors together to create the effect of mist and light, rather than sharp, defined lines. The spatial arrangement creates a strong sense of depth, with the detailed foreground of the boat and lilies leading the eye across the misty water to the distant, hazy trees and the expansive sky. The overall dynamic context is one of profound stillness and quiet contemplation, capturing a fleeting, magical moment where the boundaries between water, sky, and land dissolve into a harmonious whole.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/15fd8952bb4ffae65f9802b1a76081d06c3059c8/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/15fd8952bb4ffae65f9802b1a76081d06c3059c8/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/15fd8952bb4ffae65f9802b1a76081d06c3059c8/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/15fd8952bb4ffae65f9802b1a76081d06c3059c8/z-image.webp",
+    "sensenova": "assets/15fd8952bb4ffae65f9802b1a76081d06c3059c8/sensenova.webp",
+    "sensenova-mot-sft": "assets/15fd8952bb4ffae65f9802b1a76081d06c3059c8/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/15fd8952bb4ffae65f9802b1a76081d06c3059c8/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "0cb6a21b0549ffc705f9e072584bfb71253442f4",
+   "major": "文字/排版",
+   "sub": "标题设计",
+   "source": "pexels",
+   "prompt": "A shallow depth-of-field photograph captures the word \"CHANGE\" spelled out in six cream-colored, cube-shaped letter tiles, each bearing a bold, black, uppercase letter. The tiles are arranged in a straight horizontal line on a smooth, light gray surface, likely a tabletop, with soft, even lighting that highlights their slightly textured, matte finish. The background is intentionally blurred, revealing indistinct shapes of muted green and dark tones, suggesting an indoor setting with natural light filtering through a window or curtain. The shallow focus draws the viewer’s eye directly to the word, emphasizing its clarity and symbolic weight against the softly out-of-focus surroundings.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/0cb6a21b0549ffc705f9e072584bfb71253442f4/original.webp",
+    "gpt-image-2": "assets/0cb6a21b0549ffc705f9e072584bfb71253442f4/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/0cb6a21b0549ffc705f9e072584bfb71253442f4/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/0cb6a21b0549ffc705f9e072584bfb71253442f4/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/0cb6a21b0549ffc705f9e072584bfb71253442f4/z-image.webp",
+    "qwen-image-2.0-pro": "assets/0cb6a21b0549ffc705f9e072584bfb71253442f4/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/0cb6a21b0549ffc705f9e072584bfb71253442f4/sensenova.webp",
+    "sensenova-mot-sft": "assets/0cb6a21b0549ffc705f9e072584bfb71253442f4/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/0cb6a21b0549ffc705f9e072584bfb71253442f4/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "182e324afb7b63454f0c2de4a472492ffd4f24f8",
+   "major": "文字/排版",
+   "sub": "标题设计",
+   "source": "pexels",
+   "prompt": "The word \"SUNDAY\" is spelled out in uppercase letters using light beige, three-dimensional cutout letters that appear to be made of a smooth, matte-finished material, possibly wood or foam board. The letters are evenly spaced and centrally aligned across the top third of the frame, casting subtle shadows that suggest a soft, diffused light source from above. The background is a solid, vibrant yellow with a uniform, slightly textured surface that enhances the contrast and visual prominence of the letters. The composition is minimalist and clean, with ample negative space below the text, emphasizing the simplicity and boldness of the message.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/182e324afb7b63454f0c2de4a472492ffd4f24f8/original.webp",
+    "gpt-image-2": "assets/182e324afb7b63454f0c2de4a472492ffd4f24f8/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/182e324afb7b63454f0c2de4a472492ffd4f24f8/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/182e324afb7b63454f0c2de4a472492ffd4f24f8/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/182e324afb7b63454f0c2de4a472492ffd4f24f8/z-image.webp",
+    "qwen-image-2.0-pro": "assets/182e324afb7b63454f0c2de4a472492ffd4f24f8/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/182e324afb7b63454f0c2de4a472492ffd4f24f8/sensenova.webp",
+    "sensenova-mot-sft": "assets/182e324afb7b63454f0c2de4a472492ffd4f24f8/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/182e324afb7b63454f0c2de4a472492ffd4f24f8/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "0053e96eb3f95c4cf8f0d4a2c77c5dd980d31eca",
+   "major": "文字/排版",
+   "sub": "标题设计",
+   "source": "dreamina",
+   "prompt": "This is a minimalist and high-contrast graphic image dominated by text. The main subject is the phrase \"Take me out, Out.\" rendered in a bold, white, serif typeface with a distinct calligraphic flair. The text is arranged in three lines, centered on the frame: \"Take\" on the top line, \"me out,\" on the middle line, and \"Out.\" on the bottom line. The font features elegant, flowing curves, particularly on the 'T' in \"Take\" and the 'O' in \"Out,\" which adds a sense of sophistication and movement.\n\nThe background is a solid, deep black, creating a stark and dramatic contrast with the white lettering. This high-contrast color scheme makes the text the sole focus of the image, ensuring it is immediately legible and impactful. The color distribution is simple and effective, with the white text standing out sharply against the black field.\n\nThe texture of the image is smooth and digital, with no visible grain or physical surface. The spatial arrangement is symmetrical and balanced, with the text centrally aligned both horizontally and vertically, giving the composition a sense of stability and focus. The overall dynamic context is one of bold statement and visual clarity. The repetition of the word \"Out\" with a comma and a period creates a subtle play on words, suggesting a layered meaning—perhaps a request for an outing, or a more complex emotional or psychological state. The image functions as a piece of graphic design, likely intended for a poster, album cover, or social media post, where its directness and visual punch are key.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/0053e96eb3f95c4cf8f0d4a2c77c5dd980d31eca/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/0053e96eb3f95c4cf8f0d4a2c77c5dd980d31eca/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/0053e96eb3f95c4cf8f0d4a2c77c5dd980d31eca/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/0053e96eb3f95c4cf8f0d4a2c77c5dd980d31eca/z-image.webp",
+    "sensenova": "assets/0053e96eb3f95c4cf8f0d4a2c77c5dd980d31eca/sensenova.webp",
+    "sensenova-mot-sft": "assets/0053e96eb3f95c4cf8f0d4a2c77c5dd980d31eca/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/0053e96eb3f95c4cf8f0d4a2c77c5dd980d31eca/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "00a70cbdbdcc1ac8b77870bbdc752f25a1dd6a94",
+   "major": "文字/排版",
+   "sub": "标题设计",
+   "source": "dreamina",
+   "prompt": "This is a minimalist and high-contrast image featuring a single, bold, lowercase letter 'n' as the central subject. The letter is rendered in a solid, deep black and is set against a plain, bright white background, creating a stark and graphic visual.\n\nThe 'n' is presented in a clean, sans-serif typeface, characterized by its thick, uniform strokes and smooth, rounded curves. The vertical stem on the left is straight and substantial, while the right side forms a large, open arch that connects to the base. The negative space within the letter, particularly the large, white, oval-shaped counter, is a key compositional element, balancing the solid black form.\n\nThe lighting is even and diffuse, typical of a digital or graphic design context, with no discernible shadows or highlights. This emphasizes the flat, two-dimensional quality of the image. The color palette is strictly monochromatic, utilizing only black and white, which contributes to the image's modern, abstract, and graphic aesthetic. The spatial arrangement is simple and centered, with the letter occupying the majority of the frame, drawing the viewer's full attention to its form and the interplay between positive and negative space. There is no dynamic context or narrative; the image functions as a study in typography, form, and contrast.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/00a70cbdbdcc1ac8b77870bbdc752f25a1dd6a94/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/00a70cbdbdcc1ac8b77870bbdc752f25a1dd6a94/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/00a70cbdbdcc1ac8b77870bbdc752f25a1dd6a94/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/00a70cbdbdcc1ac8b77870bbdc752f25a1dd6a94/z-image.webp",
+    "sensenova": "assets/00a70cbdbdcc1ac8b77870bbdc752f25a1dd6a94/sensenova.webp",
+    "sensenova-mot-sft": "assets/00a70cbdbdcc1ac8b77870bbdc752f25a1dd6a94/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/00a70cbdbdcc1ac8b77870bbdc752f25a1dd6a94/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "00c6bb9640453a7abb8a0e52ddbf6368b74f4492",
+   "major": "文字/排版",
+   "sub": "标题设计",
+   "source": "dreamina",
+   "prompt": "This is a minimalist and thought-provoking photograph of a white card placed on a light-colored surface. The main subject is the text printed on the card, which reads \"forget your gender, move forward\" in a simple, black, lowercase font. The text is centered on the card, with the first line \"forget your gender,\" and the second line \"move forward\" directly below it.\n\nThe card itself appears to be made of textured paper, possibly watercolor or cardstock, which is evident from the subtle, non-uniform surface. It is positioned at a slight angle, creating a sense of depth, and casts a soft, diffused shadow to its right and bottom, indicating a light source from the upper left. The background is a plain, off-white or light gray wall or surface, which provides a neutral canvas that makes the white card and its black text stand out clearly.\n\nThe overall color palette is monochromatic and restrained, consisting of white, black, and the pale gray of the background and shadow. The lighting is soft and even, avoiding harsh highlights or deep shadows, which contributes to the image's calm and contemplative mood. The composition is clean and uncluttered, focusing the viewer's attention entirely on the message. The dynamic context is one of quiet advocacy, encouraging a forward-looking perspective that transcends traditional gender constructs.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/00c6bb9640453a7abb8a0e52ddbf6368b74f4492/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/00c6bb9640453a7abb8a0e52ddbf6368b74f4492/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/00c6bb9640453a7abb8a0e52ddbf6368b74f4492/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/00c6bb9640453a7abb8a0e52ddbf6368b74f4492/z-image.webp",
+    "sensenova": "assets/00c6bb9640453a7abb8a0e52ddbf6368b74f4492/sensenova.webp",
+    "sensenova-mot-sft": "assets/00c6bb9640453a7abb8a0e52ddbf6368b74f4492/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/00c6bb9640453a7abb8a0e52ddbf6368b74f4492/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "017b5458b2c0a7896dfc00ce49a6d1f277c62a86",
+   "major": "文字/排版",
+   "sub": "标题设计",
+   "source": "dreamina",
+   "prompt": "This is a detailed, monochromatic illustration of the text \"PRO 26\" rendered in a highly stylized, three-dimensional geometric font. The artwork is executed in a precise, graphic style, likely using pencil or a similar medium, and is set against a plain white background.\n\nThe main subject is the text itself, which is composed of thick, blocky letters and numbers. The word \"PRO\" is positioned above the numbers \"26,\" and both elements are arranged in a staggered, overlapping composition that creates a sense of depth. The letters and numbers are not flat; they are constructed from multiple concentric layers, giving them a volumetric, almost sculptural quality. This layering technique is the primary method used to create the illusion of depth and form.\n\nThe texture of the image is defined by the use of fine, parallel lines. These lines are used to create shading and highlight the three-dimensional form of the letters. On the visible side faces of the letters, the lines are drawn vertically, creating a striped pattern that suggests a light source from the left, casting shadows on the right. The interior cavities of the letters, such as the counter of the 'P', the bowl of the 'O', and the loops of the '2' and '6', are filled with concentric, curved lines that radiate from the center, enhancing the sense of depth and volume within the hollow spaces.\n\nThe spatial arrangement is dynamic, with the \"PRO\" block appearing to be slightly behind and above the \"26\" block, which is positioned more in the foreground. The overlapping edges are sharp and clean, emphasizing the geometric nature of the design. The overall lighting is consistent and appears to come from the upper left, as indicated by the direction of the shadows and the highlights on the top and left edges of the forms.\n\nThe color palette is strictly monochromatic, utilizing black, white, and various shades of gray. The stark contrast between the black lines and the white background makes the image visually striking and emphasizes the intricate details of the line work. The image has a clean, modern, and graphic quality, with a strong focus on form, perspective, and the interplay of light and shadow.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/017b5458b2c0a7896dfc00ce49a6d1f277c62a86/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/017b5458b2c0a7896dfc00ce49a6d1f277c62a86/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/017b5458b2c0a7896dfc00ce49a6d1f277c62a86/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/017b5458b2c0a7896dfc00ce49a6d1f277c62a86/z-image.webp",
+    "sensenova": "assets/017b5458b2c0a7896dfc00ce49a6d1f277c62a86/sensenova.webp",
+    "sensenova-mot-sft": "assets/017b5458b2c0a7896dfc00ce49a6d1f277c62a86/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/017b5458b2c0a7896dfc00ce49a6d1f277c62a86/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "02f27c1b884daf065d595bfd9b8e0b93d9509c4b",
+   "major": "文字/排版",
+   "sub": "标题设计",
+   "source": "dreamina",
+   "prompt": "This is a close-up, high-angle photograph of a printed label or sign, characterized by its clean, minimalist design and strong visual contrast. The main subject is the text, which is centrally composed on a white, textured surface that appears to be paper or cardstock. The primary text, \"上海苏州\" (Shànghǎi Sūzhōu), is rendered in a bold, vibrant red, using a traditional Chinese calligraphic style with thick, flowing strokes. Directly beneath this, the English translation \"shanghai suzhou river\" is printed in a smaller, simpler, lowercase red sans-serif font. The color palette is stark and limited, consisting of red text on a white background, which creates a powerful visual impact. The lighting is bright and even, likely from an overhead source, which illuminates the surface uniformly and casts a soft, dark shadow along the bottom edge of the frame, suggesting the object is resting on a flat surface. The texture of the white paper is subtly visible, adding a tactile quality to the image. The overall composition is static and focused, emphasizing the text as the sole point of interest. The phrase \"Shanghai Suzhou River\" refers to a significant waterway in Shanghai, and the image likely serves as a title, label, or branding element for a project, artwork, or publication related to this location.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/02f27c1b884daf065d595bfd9b8e0b93d9509c4b/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/02f27c1b884daf065d595bfd9b8e0b93d9509c4b/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/02f27c1b884daf065d595bfd9b8e0b93d9509c4b/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/02f27c1b884daf065d595bfd9b8e0b93d9509c4b/z-image.webp",
+    "sensenova": "assets/02f27c1b884daf065d595bfd9b8e0b93d9509c4b/sensenova.webp",
+    "sensenova-mot-sft": "assets/02f27c1b884daf065d595bfd9b8e0b93d9509c4b/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/02f27c1b884daf065d595bfd9b8e0b93d9509c4b/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "0445bf33a2ce14c06f9f5c73dc8758b21ea1714f",
+   "major": "文字/排版",
+   "sub": "标题设计",
+   "source": "dreamina",
+   "prompt": "This is a detailed, natural image caption of the provided photograph.\n\nThis image captures a striking example of urban art, featuring a piece of graffiti-style text painted in bold black on a weathered, off-white concrete wall. The main subject is the text itself, which reads \"Graffiti style text\" in a dynamic, hand-drawn script. The lettering is characterized by thick, expressive brushstrokes with varying line weights, creating a sense of movement and energy. The word \"Graffiti\" is positioned above \"style text,\" and the entire phrase is angled slightly upwards from left to right. A registered trademark symbol (®) is visible to the right of the word \"text,\" suggesting this is a branded font or design.\n\nThe background is a large, textured concrete wall, likely part of a building or underpass. The wall is composed of large, rectangular panels, with visible horizontal and vertical seams that create a grid-like pattern. The surface of the concrete is rough and uneven, with subtle stains, discoloration, and minor imperfections that add to its gritty, industrial character. The color of the wall is a pale, off-white or light beige, which provides a stark contrast to the deep black of the graffiti.\n\nThe lighting in the scene is dramatic and directional, coming from the upper left. This creates a strong, sharp shadow that cuts diagonally across the wall, partially obscuring the top-left portion of the image. The shadow is cast by an unseen object, possibly a building or an overhang, and it adds a sense of depth and dimension to the composition. The interplay of light and shadow highlights the texture of the concrete and the three-dimensional quality of the painted letters.\n\nThe overall color palette is monochromatic, dominated by the contrast between the black text, the off-white wall, and the dark shadows. The lighting imparts a warm, golden tone to the sunlit areas, suggesting the photo was taken during the early morning or late afternoon when the sun is low in the sky. The spatial arrangement of the elements—the angled text, the diagonal shadow, and the grid of the wall—creates a dynamic and visually engaging composition that captures the raw, urban aesthetic of street art.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/0445bf33a2ce14c06f9f5c73dc8758b21ea1714f/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/0445bf33a2ce14c06f9f5c73dc8758b21ea1714f/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/0445bf33a2ce14c06f9f5c73dc8758b21ea1714f/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/0445bf33a2ce14c06f9f5c73dc8758b21ea1714f/z-image.webp",
+    "sensenova": "assets/0445bf33a2ce14c06f9f5c73dc8758b21ea1714f/sensenova.webp",
+    "sensenova-mot-sft": "assets/0445bf33a2ce14c06f9f5c73dc8758b21ea1714f/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/0445bf33a2ce14c06f9f5c73dc8758b21ea1714f/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "1e56690bbb7291312e9a89cff7d7e02a6a9752f2",
+   "major": "动物/生物",
+   "sub": "其他动物",
+   "source": "pexels",
+   "prompt": "A close-up shot captures a vibrant display of fresh, raw fish arranged in dense, overlapping rows, their silvery-gray scales glistening under bright, even lighting that accentuates the moist sheen of their skin. The fish, likely a type of cod or similar flatfish, exhibit large, dark, slightly bulging eyes and broad, flattened heads with visible gill slits and delicate, translucent fins. One fish in the foreground has a metallic hook protruding from its mouth, suggesting recent handling or preparation. Beneath this layer of larger fish, a cluster of vividly colored, bright red fish—possibly rockfish or snapper—adds a striking contrast with their glossy, saturated hues and prominent, round eyes. The composition is tightly framed, emphasizing texture, scale detail, and the raw, unprocessed state of the seafood, set against a blurred background hinting at a market stall or fishmonger’s counter.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/1e56690bbb7291312e9a89cff7d7e02a6a9752f2/original.webp",
+    "gpt-image-2": "assets/1e56690bbb7291312e9a89cff7d7e02a6a9752f2/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/1e56690bbb7291312e9a89cff7d7e02a6a9752f2/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/1e56690bbb7291312e9a89cff7d7e02a6a9752f2/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/1e56690bbb7291312e9a89cff7d7e02a6a9752f2/z-image.webp",
+    "qwen-image-2.0-pro": "assets/1e56690bbb7291312e9a89cff7d7e02a6a9752f2/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/1e56690bbb7291312e9a89cff7d7e02a6a9752f2/sensenova.webp",
+    "sensenova-mot-sft": "assets/1e56690bbb7291312e9a89cff7d7e02a6a9752f2/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/1e56690bbb7291312e9a89cff7d7e02a6a9752f2/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "28569e78e603bdeae435cf3d79df05f0a550bcfc",
+   "major": "动物/生物",
+   "sub": "其他动物",
+   "source": "pexels",
+   "prompt": "A brindle-coated dog with a muscular build and a rich brown and black striped pattern leans forward with its front paws extended, gently nuzzling the belly of a tabby cat lying on its back. The cat, with gray and black striped fur and a white underbelly, appears relaxed and playful, its paws splayed out and eyes half-closed in a state of contentment. The scene unfolds on a patch of dry, dusty earth scattered with small twigs and leaves, under soft natural daylight. In the background, a pile of brown, rough-textured coconuts rests near the base of a tree trunk, adding a rustic, outdoor ambiance to the moment. The dog’s focused expression and the cat’s serene posture suggest a gentle, affectionate interaction rather than a confrontation.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/28569e78e603bdeae435cf3d79df05f0a550bcfc/original.webp",
+    "gpt-image-2": "assets/28569e78e603bdeae435cf3d79df05f0a550bcfc/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/28569e78e603bdeae435cf3d79df05f0a550bcfc/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/28569e78e603bdeae435cf3d79df05f0a550bcfc/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/28569e78e603bdeae435cf3d79df05f0a550bcfc/z-image.webp",
+    "qwen-image-2.0-pro": "assets/28569e78e603bdeae435cf3d79df05f0a550bcfc/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/28569e78e603bdeae435cf3d79df05f0a550bcfc/sensenova.webp",
+    "sensenova-mot-sft": "assets/28569e78e603bdeae435cf3d79df05f0a550bcfc/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/28569e78e603bdeae435cf3d79df05f0a550bcfc/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "02a9efa67efc5b305f4779088089b3e29a1d0444",
+   "major": "动物/生物",
+   "sub": "其他动物",
+   "source": "dreamina",
+   "prompt": "This is a serene and fantastical digital illustration depicting a tranquil night scene on a celestial body, likely the Moon. The image is dominated by a massive, luminous full moon that fills the upper portion of the frame, its surface detailed with craters and maria, glowing with a cool, ethereal blue-white light. The moon's light casts a soft, diffused illumination over the entire scene, creating a monochromatic palette of blues, greys, and deep blacks.\n\nIn the foreground, two black cats are silhouetted against the brilliant backdrop. They are sitting side-by-side on a textured, grey, and cratered landscape that resembles the lunar surface. The cats are viewed from behind, their forms dark and distinct, with their pointed ears and upright postures suggesting they are calmly observing the vastness of space. Their presence adds a sense of scale and a touch of whimsy to the scene.\n\nThe background is a deep, dark night sky, speckled with numerous bright stars that twinkle against the blackness. The overall lighting is dramatic, with the moon as the primary light source, creating a strong contrast between the bright celestial body and the dark silhouettes of the cats and the landscape. The composition is balanced, with the two cats positioned centrally in the lower third, drawing the viewer's eye from the foreground to the immense moon. The texture of the ground is rough and uneven, with visible craters and shadows, enhancing the sense of a desolate, otherworldly environment. The overall mood is one of quiet contemplation, wonder, and peaceful solitude.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/02a9efa67efc5b305f4779088089b3e29a1d0444/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/02a9efa67efc5b305f4779088089b3e29a1d0444/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/02a9efa67efc5b305f4779088089b3e29a1d0444/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/02a9efa67efc5b305f4779088089b3e29a1d0444/z-image.webp",
+    "sensenova": "assets/02a9efa67efc5b305f4779088089b3e29a1d0444/sensenova.webp",
+    "sensenova-mot-sft": "assets/02a9efa67efc5b305f4779088089b3e29a1d0444/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/02a9efa67efc5b305f4779088089b3e29a1d0444/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "0679fbc7bc86f28383fa57557ae9231595a1bfd5",
+   "major": "动物/生物",
+   "sub": "其他动物",
+   "source": "dreamina",
+   "prompt": "This is a detailed and comprehensive description of the natural image provided.\n\nThe image presents a striking and elegant sculpture of an octopus, captured in a studio setting. The main subject is a highly stylized, abstract representation of an octopus, rendered in a uniform, pure white material that appears to be polished ceramic or a similar smooth, non-porous substance. The sculpture is composed of multiple tentacles that are intricately intertwined, creating a complex and dynamic composition. The tentacles are thick and robust, with a smooth, flowing form that suggests fluidity and movement. Each tentacle is detailed with a row of small, circular suckers along its underside, which adds a touch of realism to the otherwise abstract design. The tentacles twist and curl around each other, with one prominent tentacle rising high and curling gracefully at the top, while others spiral and loop in various directions, creating a sense of depth and complexity.\n\nThe background is a simple, gradient gray, which transitions from a lighter shade at the bottom to a darker shade at the top. This gradient background helps to highlight the white sculpture, making it stand out prominently. The lighting in the image is soft and diffused, coming from the front and slightly above, which creates gentle shadows and highlights that accentuate the three-dimensional form of the sculpture. The light reflects off the smooth surface of the white material, giving it a subtle sheen and enhancing its polished appearance.\n\nThe overall color palette is minimalistic, dominated by the stark white of the sculpture and the neutral gray of the background. This monochromatic scheme emphasizes the form, texture, and intricate details of the sculpture. The texture of the sculpture is smooth and uniform, with no visible imperfections, which contributes to its refined and elegant appearance. The spatial arrangement of the tentacles creates a sense of balance and harmony, with the interwoven forms filling the frame in a visually engaging way.\n\nThe image does not depict any dynamic context or action, as the sculpture is static. However, the flowing lines and the way the tentacles are arranged suggest a sense of movement and fluidity, as if the octopus is in the midst of a graceful dance. The overall impression is one of beauty, elegance, and artistic craftsmanship, with the sculpture serving as a captivating focal point against the simple, uncluttered background.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/0679fbc7bc86f28383fa57557ae9231595a1bfd5/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/0679fbc7bc86f28383fa57557ae9231595a1bfd5/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/0679fbc7bc86f28383fa57557ae9231595a1bfd5/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/0679fbc7bc86f28383fa57557ae9231595a1bfd5/z-image.webp",
+    "sensenova": "assets/0679fbc7bc86f28383fa57557ae9231595a1bfd5/sensenova.webp",
+    "sensenova-mot-sft": "assets/0679fbc7bc86f28383fa57557ae9231595a1bfd5/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/0679fbc7bc86f28383fa57557ae9231595a1bfd5/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "0732b2931713837a4b728ef933fde5be3f48d0a2",
+   "major": "动物/生物",
+   "sub": "其他动物",
+   "source": "dreamina",
+   "prompt": "This is a highly detailed, futuristic image of a robotic frog, presented as a piece of science fiction art. The main subject is a mechanical amphibian, meticulously crafted from metallic components, which is the central focus of the composition.\n\nThe robot frog is depicted in a crouched, ready-to-jump pose, with its powerful hind legs extended and its front legs supporting its weight. Its body is a complex assembly of silver and dark gray metal parts, featuring a sleek, aerodynamic head with a large, prominent, circular eye that resembles a camera lens. The torso is partially exposed, revealing intricate inner workings such as gears, cogs, and mechanical linkages, which are visible through cutaway sections of the casing. The limbs are articulated with joints and are equipped with multiple, slender, segmented toes ending in small, spherical pads, suggesting a design for gripping or precise movement. A notable feature is the frog's tail, which is not a biological appendage but a sophisticated mechanical device, possibly a thruster or stabilizer, with a complex, articulated structure.\n\nThe image is set against a simple, dark gray background that fades into a slightly lighter shade towards the top, creating a subtle gradient. This minimalist backdrop ensures that all attention is drawn to the robot. The lighting is dramatic and directional, originating from the upper left, which casts strong highlights on the metallic surfaces and creates deep, defined shadows. This lighting technique accentuates the three-dimensional form, the reflective quality of the polished metal, and the intricate textures of the various components, from smooth, polished plates to the more complex, machined surfaces of the gears and joints.\n\nThe overall color palette is monochromatic, dominated by shades of silver, gray, and black, which enhances the technological and industrial feel of the subject. The spatial arrangement places the robot frog slightly off-center, allowing for a clear view of its side profile and the complexity of its construction. The image evokes a sense of advanced technology and the fusion of biology and machinery, presenting a dynamic and imaginative vision of a future robotic creature.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/0732b2931713837a4b728ef933fde5be3f48d0a2/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/0732b2931713837a4b728ef933fde5be3f48d0a2/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/0732b2931713837a4b728ef933fde5be3f48d0a2/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/0732b2931713837a4b728ef933fde5be3f48d0a2/z-image.webp",
+    "sensenova": "assets/0732b2931713837a4b728ef933fde5be3f48d0a2/sensenova.webp",
+    "sensenova-mot-sft": "assets/0732b2931713837a4b728ef933fde5be3f48d0a2/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/0732b2931713837a4b728ef933fde5be3f48d0a2/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "097f66a67278f6196f0a7331192b6ffdee456271",
+   "major": "动物/生物",
+   "sub": "其他动物",
+   "source": "dreamina",
+   "prompt": "This is a clean, studio-style product photograph of a small, stylized figurine, presented against a minimalist background. The main subject is a cute, anthropomorphic cat character, viewed from a three-quarter side profile facing right. The figurine is designed with a rounded, blocky form, giving it a modern, collectible toy aesthetic.\n\nThe cat is dressed in a full-body, hooded onesie with a distinct pattern of horizontal stripes in two shades of blue: a vibrant, medium blue and a lighter, sky blue. The hood features two pointed, upright ears, with the inner part of the ears colored a soft pink. The character's face is visible through the opening of the hood, showing a large, round black eye, a small pink nose, and three short, black whiskers on each cheek. The body, arms, and legs are also covered in the same striped pattern. The figurine has a long, striped tail that curves upwards and to the left. Its hands and feet are a solid, bright blue, resembling simple boots or gloves.\n\nThe figurine is positioned on a smooth, white surface, which casts a soft, diffused shadow to its right and slightly behind it, indicating a primary light source from the upper left. The background is a seamless, neutral gray gradient, which helps to isolate the subject and emphasize its colors and form. The lighting is soft and even, creating gentle highlights on the glossy surface of the figurine, particularly on the hood and the top of the head, suggesting a smooth, possibly plastic or resin material. The overall color palette is dominated by various shades of blue, accented by the pink of the nose and ears, and the black of the eye and whiskers. The composition is simple and focused, highlighting the playful and charming design of the toy.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/097f66a67278f6196f0a7331192b6ffdee456271/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/097f66a67278f6196f0a7331192b6ffdee456271/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/097f66a67278f6196f0a7331192b6ffdee456271/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/097f66a67278f6196f0a7331192b6ffdee456271/z-image.webp",
+    "sensenova": "assets/097f66a67278f6196f0a7331192b6ffdee456271/sensenova.webp",
+    "sensenova-mot-sft": "assets/097f66a67278f6196f0a7331192b6ffdee456271/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/097f66a67278f6196f0a7331192b6ffdee456271/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "173f3dc2889d7e33a7fdbabeff4575acfe47ed66",
+   "major": "动物/生物",
+   "sub": "其他动物",
+   "source": "crawl",
+   "prompt": "维持原视角不变，将底图渲染为东方神话风格的超现实游戏CG场景：主体改为一只巨大的灵鹿穿越悬浮山谷疾驰而来，鹿角如发光枝晶般向外延展，近景特写充满神性张力；前景使用被气流卷起的花瓣、符纸、细小光点与薄雾做虚化处理，替代普通落叶；背景是漂浮岩岛、瀑布、云海与远处宫阙，在高速运动中形成梦幻式动态模糊。整体色彩采用月白、青金、翡翠绿与暖金点缀，暗部深沉但通透，光线不是直白烈日，而是层叠天光与灵性辉光交织，强调空灵、神秘、庄严与震撼的超现实视觉冲击，构图强透视，空间纵深极强，超高清，原比例。",
+   "original_prompt": "维持原视角不变，将底图渲染为游戏CG风格，极具艺术感、震撼人心，色彩丰富，暗部叠加，特写镜头，超高清。落叶飞溅，前景落叶虚化，动态模糊，背景动态虚化，阳光灿烂，光影交错，突出速度感和视觉冲击力，强透视。原比例。",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/173f3dc2889d7e33a7fdbabeff4575acfe47ed66/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/173f3dc2889d7e33a7fdbabeff4575acfe47ed66/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/173f3dc2889d7e33a7fdbabeff4575acfe47ed66/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/173f3dc2889d7e33a7fdbabeff4575acfe47ed66/z-image.webp",
+    "sensenova": "assets/173f3dc2889d7e33a7fdbabeff4575acfe47ed66/sensenova.webp",
+    "sensenova-mot-sft": "assets/173f3dc2889d7e33a7fdbabeff4575acfe47ed66/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/173f3dc2889d7e33a7fdbabeff4575acfe47ed66/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "1a2e91ea7fd3f0702dbe08f2f06d0fabff0db6bb",
+   "major": "动物/生物",
+   "sub": "其他动物",
+   "source": "dreamina",
+   "prompt": "This is a whimsical and detailed digital illustration of two cats at a dinner table, creating a humorous scene of modern-day distraction. The image is rich in warm lighting, textures, and narrative elements.\n\nThe main subjects are two cats seated at a wooden dining table. On the left, a large, fluffy ginger tabby cat is the central focus. It is sitting upright, holding a black smartphone in its paws, its attention completely absorbed by the glowing screen. A plume of blue-tinged smoke or steam rises from the phone, suggesting it is overheating or malfunctioning, adding a surreal and comedic element. The cat's expression is one of intense concentration, with wide, green eyes fixed on the device.\n\nTo the right, a cream-colored cat with dark points (resembling a Ragdoll or Himalayan) sits with a look of exasperation and disappointment. Its blue eyes are wide, and it is reaching out with a pink-pawed front leg towards the ginger cat, as if trying to get its attention or protest the situation. Its posture and gesture clearly convey a sense of being ignored.\n\nIn the foreground, a white plate holds a whole, cooked fish, likely a sardine or small herring, glistening in a light sauce. The fish is the clear object of the meal, now being neglected. The table is set with a patterned tablecloth, a fork, a knife, and a spoon, all arranged as if for a proper dinner.\n\nThe background is a cozy, warmly lit room. A lamp with a cream-colored shade casts a soft, yellow glow, illuminating the scene and creating a warm ambiance. Behind the cats, a window shows the dark blue of a nighttime sky, contrasting with the interior warmth. A framed picture hangs on the yellow wall, and a patterned curtain is visible to the right. The overall color palette is dominated by warm yellows, oranges, and browns, with the cool blue of the smoke and the cat's eyes providing a striking contrast.\n\nThe composition uses a shallow depth of field, keeping the cats and the immediate table setting in sharp focus while the background is softly blurred. This draws the viewer's attention to the central narrative: the humorous conflict between the two cats, where the promise of a delicious meal is being sacrificed for the allure of a smartphone. The image captures a dynamic moment of interaction, highlighting themes of distraction, modern technology, and the simple desires of pets.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/1a2e91ea7fd3f0702dbe08f2f06d0fabff0db6bb/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/1a2e91ea7fd3f0702dbe08f2f06d0fabff0db6bb/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/1a2e91ea7fd3f0702dbe08f2f06d0fabff0db6bb/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/1a2e91ea7fd3f0702dbe08f2f06d0fabff0db6bb/z-image.webp",
+    "sensenova": "assets/1a2e91ea7fd3f0702dbe08f2f06d0fabff0db6bb/sensenova.webp",
+    "sensenova-mot-sft": "assets/1a2e91ea7fd3f0702dbe08f2f06d0fabff0db6bb/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/1a2e91ea7fd3f0702dbe08f2f06d0fabff0db6bb/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "0204baf2aa3f9e4ca309e6f1f5ad4a87f57ea36f",
+   "major": "汽车",
+   "sub": "其他车型",
+   "source": "pexels",
+   "prompt": "A sleek, high-performance white Subaru sedan speeds along a paved road, captured in motion with a dynamic blur effect that emphasizes its velocity. The car features a prominent black rear spoiler, a sporty black rear diffuser with dual exhaust outlets, and custom black side skirts that accentuate its aggressive stance. Its dark-tinted windows and black alloy wheels with red brake calipers add to its striking appearance. The vehicle's California license plate reads \"5U55,\" and a small orange reflector is visible on the rear bumper. The background is a blur of dense, autumnal trees with golden and brown foliage, suggesting a scenic, forest-lined highway. The lighting is soft and diffused, likely from an overcast sky, enhancing the car's glossy white paint and the contrast with its black aerodynamic components.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/0204baf2aa3f9e4ca309e6f1f5ad4a87f57ea36f/original.webp",
+    "gpt-image-2": "assets/0204baf2aa3f9e4ca309e6f1f5ad4a87f57ea36f/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/0204baf2aa3f9e4ca309e6f1f5ad4a87f57ea36f/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/0204baf2aa3f9e4ca309e6f1f5ad4a87f57ea36f/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/0204baf2aa3f9e4ca309e6f1f5ad4a87f57ea36f/z-image.webp",
+    "qwen-image-2.0-pro": "assets/0204baf2aa3f9e4ca309e6f1f5ad4a87f57ea36f/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/0204baf2aa3f9e4ca309e6f1f5ad4a87f57ea36f/sensenova.webp",
+    "sensenova-mot-sft": "assets/0204baf2aa3f9e4ca309e6f1f5ad4a87f57ea36f/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/0204baf2aa3f9e4ca309e6f1f5ad4a87f57ea36f/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "0330cedc3f3e997c3d35266214092847e8f2301d",
+   "major": "汽车",
+   "sub": "其他车型",
+   "source": "pexels",
+   "prompt": "A detailed model of a Space Shuttle, painted in white with black and red accents, is depicted mid-launch against a vibrant, dreamlike backdrop of swirling electric blue and cyan hues. The shuttle, bearing the words \"United States\" along its side and a small American flag emblem, is mounted atop a red-orange rocket booster with visible vertical ridges. Bright, glowing orange flames erupt from the base of the rocket, creating a dynamic plume that rises upward, suggesting powerful propulsion. The background is softly blurred with bokeh effects, featuring luminous white and purple highlights that evoke the atmosphere of outer space or a futuristic digital environment. The entire scene is illuminated with a high-contrast, neon aesthetic, emphasizing the shuttle’s sleek, aerodynamic form and the dramatic energy of its ascent.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/0330cedc3f3e997c3d35266214092847e8f2301d/original.webp",
+    "gpt-image-2": "assets/0330cedc3f3e997c3d35266214092847e8f2301d/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/0330cedc3f3e997c3d35266214092847e8f2301d/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/0330cedc3f3e997c3d35266214092847e8f2301d/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/0330cedc3f3e997c3d35266214092847e8f2301d/z-image.webp",
+    "qwen-image-2.0-pro": "assets/0330cedc3f3e997c3d35266214092847e8f2301d/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/0330cedc3f3e997c3d35266214092847e8f2301d/sensenova.webp",
+    "sensenova-mot-sft": "assets/0330cedc3f3e997c3d35266214092847e8f2301d/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/0330cedc3f3e997c3d35266214092847e8f2301d/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "00020eecbc30643710787a13cbe88b5ebf11de29",
+   "major": "汽车",
+   "sub": "其他车型",
+   "source": "dreamina",
+   "prompt": "This is a detailed, close-up photograph of a car's interior, focusing on a luxurious armrest. The main subject is a rectangular armrest, upholstered in a soft, light gray, velvety or suede-like material. The word \"PORSCHE\" is prominently embroidered in a contrasting black, sans-serif font across the top surface. The armrest is meticulously finished with precise, white or light-colored stitching that outlines its edges, adding a touch of elegance and craftsmanship.\n\nThe armrest is positioned in the foreground, slightly angled, and rests on a black base that appears to be made of a smooth, hard plastic or leather. In the background, the car's seats are visible, upholstered in black leather with a subtle perforated texture, likely for ventilation. These seats are accented with vibrant red stitching along the seams, which creates a striking contrast with the black material and complements the red seatbelt strap seen on the far left. The overall color palette is dominated by black, gray, and red, creating a sophisticated and sporty aesthetic.\n\nThe lighting is soft and directional, likely from a studio setup, which highlights the textures of the materials—the plushness of the armrest, the smoothness of the leather, and the fine weave of the fabric. The depth of field is shallow, keeping the armrest in sharp focus while the background elements are gently blurred, drawing the viewer's attention to the brand and the quality of the materials. The composition emphasizes the premium feel and attention to detail characteristic of a high-end vehicle.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/00020eecbc30643710787a13cbe88b5ebf11de29/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/00020eecbc30643710787a13cbe88b5ebf11de29/gemini-3.1-flash-image-preview.webp",
+    "z-image": "assets/00020eecbc30643710787a13cbe88b5ebf11de29/z-image.webp",
+    "sensenova": "assets/00020eecbc30643710787a13cbe88b5ebf11de29/sensenova.webp",
+    "sensenova-mot-sft": "assets/00020eecbc30643710787a13cbe88b5ebf11de29/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/00020eecbc30643710787a13cbe88b5ebf11de29/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "021580da829633c8f6d2057dee4fa6ba6ca1abce",
+   "major": "汽车",
+   "sub": "其他车型",
+   "source": "dreamina",
+   "prompt": "This is a vibrant and stylized 3D rendering of a collection of eight vehicles, presented in a low-poly, geometric art style. The scene is set against a plain, bright white background, which emphasizes the colorful and distinct forms of the cars. The lighting is bright and even, likely simulating a studio or midday sun, casting soft, elongated shadows to the lower right of each vehicle, indicating a light source from the upper left.\n\nThe main subjects are a diverse assortment of cars, including sedans, station wagons, and pickup trucks, all rendered with a simplified, blocky aesthetic. The color palette is bright and varied, featuring a mix of primary and pastel hues. The vehicles are arranged in a loose, scattered composition across the frame.\n\nIn the top row, from left to right:\n- A red two-door sedan with a prominent rear spoiler.\n- A beige station wagon with a wooden panel design on its sides and a roof rack.\n- A yellow pickup truck with an open cargo bed.\n\nIn the middle row:\n- A cream-colored sedan.\n- A brown sedan.\n- A green pickup truck carrying a load of cylindrical barrels in its bed.\n\nIn the bottom row:\n- A two-tone sedan, pink on the top half and teal on the bottom half.\n- A red pickup truck carrying two wooden crates in its bed.\n\nThe textures are smooth and uniform, with no visible details like paint imperfections or complex materials, reinforcing the clean, digital nature of the image. The overall impression is one of playful, retro-inspired design, reminiscent of classic toy cars or video game assets. The spatial arrangement creates a sense of depth and variety, showcasing the different shapes and functions of the vehicles.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/021580da829633c8f6d2057dee4fa6ba6ca1abce/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/021580da829633c8f6d2057dee4fa6ba6ca1abce/gemini-3.1-flash-image-preview.webp",
+    "z-image": "assets/021580da829633c8f6d2057dee4fa6ba6ca1abce/z-image.webp",
+    "sensenova": "assets/021580da829633c8f6d2057dee4fa6ba6ca1abce/sensenova.webp",
+    "sensenova-mot-sft": "assets/021580da829633c8f6d2057dee4fa6ba6ca1abce/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/021580da829633c8f6d2057dee4fa6ba6ca1abce/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "0315abbc637d361de97bf8cf4769f82eed169343",
+   "major": "汽车",
+   "sub": "其他车型",
+   "source": "dreamina",
+   "prompt": "This is a vibrant and cheerful 3D animated illustration depicting a group of young children and animal friends on a joyful outdoor adventure in a sunlit forest.\n\nThe main subject is a whimsical, lime-green vintage-style car, which serves as the centerpiece of the scene. The car is elaborately decorated with natural elements, including small trees, flowers, and leaves, giving it a playful, nature-themed appearance. It is filled with characters: a young boy with brown hair and a scout hat is driving, while another boy with a similar hat leans out of the passenger window, waving. On the roof, a large, friendly-looking brown bear and a smaller, grey bear with an orange scarf are waving. A small, yellow bird is perched on the roof, and a squirrel is visible in the back seat.\n\nSurrounding the car are four children, all dressed in matching brown scout uniforms with hats and sashes. They are all smiling and appear to be in high spirits, with some waving and one jumping excitedly. The children and animals are arranged in a dynamic composition, creating a sense of movement and camaraderie.\n\nThe background is a lush, idyllic forest on a bright, sunny day. Tall trees with green leaves and brown trunks fill the scene, and the ground is covered in green grass dotted with colorful wildflowers. The sky is a clear, brilliant blue with a few soft, white clouds. The lighting is bright and even, characteristic of a sunny day, casting soft shadows and highlighting the vibrant colors of the scene.\n\nThe overall color palette is dominated by bright greens, blues, and earthy browns, creating a cheerful and inviting atmosphere. The textures are smooth and stylized, typical of modern 3D animation, with a focus on clean lines and a friendly, approachable aesthetic. The image conveys a strong sense of friendship, adventure, and harmony with nature.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/0315abbc637d361de97bf8cf4769f82eed169343/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/0315abbc637d361de97bf8cf4769f82eed169343/gemini-3.1-flash-image-preview.webp",
+    "z-image": "assets/0315abbc637d361de97bf8cf4769f82eed169343/z-image.webp",
+    "sensenova": "assets/0315abbc637d361de97bf8cf4769f82eed169343/sensenova.webp",
+    "sensenova-mot-sft": "assets/0315abbc637d361de97bf8cf4769f82eed169343/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/0315abbc637d361de97bf8cf4769f82eed169343/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "035ad1c7f0dc427ea4e55c0a5f7e0b6fad7efe9f",
+   "major": "汽车",
+   "sub": "其他车型",
+   "source": "dreamina",
+   "prompt": "This is a professional studio photograph of a futuristic, silver electric van, presented from a front three-quarter angle. The vehicle's design is characterized by sharp, geometric lines and a highly modern, minimalist aesthetic. The main subject, the van, is the central focus, positioned slightly to the left of the frame, allowing a clear view of its front and passenger side.\n\nThe van's body is a sleek, metallic silver, with a smooth, reflective finish that catches the studio lighting. Its front end is dominated by a large, flat, black grille area, which is a common design element for electric vehicles. The grille features a prominent, stylized logo in the center, resembling a shield or a stylized \"M\" or \"H\". Flanking the grille are sharp, angular headlights that are illuminated, casting a bright white light. Below the main grille, a lower air intake section with a black mesh pattern is visible, and a small, rectangular plate with Chinese characters (which appear to be \"申沃\") is mounted on the bumper.\n\nThe vehicle's profile is boxy and functional, with a high roofline and a large, flat cargo area. The side windows are dark-tinted, obscuring the interior. A distinctive feature is the vertical, segmented light strip on the front fender, which extends down the side of the vehicle. The side mirror is a modern, streamlined design, and a small, orange-colored accent is visible on the mirror housing. The rear of the van features a vertical vent or grille on the side panel. The wheels are large, with a complex, multi-spoke alloy design that complements the vehicle's futuristic look.\n\nThe background is a seamless, neutral gray gradient, which fades from a lighter shade at the bottom to a darker shade at the top, effectively isolating the van and emphasizing its form. The lighting is soft and diffused, typical of a studio setting, creating subtle highlights on the van's body and gentle shadows beneath it, which adds depth and dimension. The overall color palette is monochromatic, dominated by shades of silver, black, and gray, with the white light from the headlights and the small orange accent providing points of contrast. The image conveys a sense of advanced technology, efficiency, and clean design.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/035ad1c7f0dc427ea4e55c0a5f7e0b6fad7efe9f/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/035ad1c7f0dc427ea4e55c0a5f7e0b6fad7efe9f/gemini-3.1-flash-image-preview.webp",
+    "z-image": "assets/035ad1c7f0dc427ea4e55c0a5f7e0b6fad7efe9f/z-image.webp",
+    "sensenova": "assets/035ad1c7f0dc427ea4e55c0a5f7e0b6fad7efe9f/sensenova.webp",
+    "sensenova-mot-sft": "assets/035ad1c7f0dc427ea4e55c0a5f7e0b6fad7efe9f/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/035ad1c7f0dc427ea4e55c0a5f7e0b6fad7efe9f/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "0aadf2920e06fcb0cefb0aec2ac90e8b91a102af",
+   "major": "汽车",
+   "sub": "其他车型",
+   "source": "dreamina",
+   "prompt": "This is a detailed, close-up shot of a modern car's interior, focusing on the driver's side door panel and a portion of the center console. The image captures a sophisticated and sporty aesthetic through its use of color, materials, and lighting.\n\nThe main subject is the car's door panel, which is a study in contrast and texture. The lower section of the door is upholstered in a vibrant, rich red leather, which is meticulously stitched with matching red thread, creating a luxurious and high-performance feel. This red leather extends to the door handle, which is a sleek, metallic silver piece with a modern, ergonomic design. The upper section of the door panel is finished in a contrasting black material, likely a textured leather or high-quality synthetic, which is also accented with red stitching along the seam. Integrated into this black section are a cluster of black, rectangular buttons for controlling the power windows and side mirrors, each marked with white icons. To the right of the door handle, a circular, silver-finished rotary dial, likely for climate control, is visible, with a red indicator light glowing on its face.\n\nThe background elements include the car's interior, which is predominantly black. The top of the frame shows the A-pillar and a portion of the side-view mirror, which is reflected in the window. The center console, visible on the right, features a black, textured surface, possibly carbon fiber or a similar material, with a horizontal strip of bright red ambient lighting that runs along its edge. Below this, a climate control knob with a blue and red indicator is partially visible.\n\nThe lighting in the image is dramatic and atmospheric, creating a sense of depth and luxury. The primary light source appears to be the internal ambient lighting, which casts a strong, warm red glow from the door panel, the console, and the climate control dial. This red light contrasts sharply with the deep black of the surrounding surfaces, making the red elements pop. The lighting also creates subtle reflections on the metallic door handle and the glossy black surfaces, enhancing their textures.\n\nThe color distribution is dominated by a bold triad of black, red, and silver. Black serves as the base, providing a dark canvas that makes the vibrant red accents and the cool silver metallics stand out. The red is used strategically as a highlight, drawing the eye to key features like the stitching, the ambient lighting, and the control dials. The silver adds a touch of modern elegance and contrast.\n\nThe textures are varied and well-defined. The smooth, soft sheen of the red leather contrasts with the matte, slightly rough texture of the black upper panel. The metallic door handle and rotary dial have a polished, reflective surface. The stitching is precise and uniform, indicating high-quality craftsmanship. The overall spatial arrangement is clean and organized, with the controls logically placed for ease of use. The composition is tight, focusing on the details and creating a sense of intimacy and premium quality, suggesting a high-end or performance-oriented vehicle.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/0aadf2920e06fcb0cefb0aec2ac90e8b91a102af/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/0aadf2920e06fcb0cefb0aec2ac90e8b91a102af/gemini-3.1-flash-image-preview.webp",
+    "z-image": "assets/0aadf2920e06fcb0cefb0aec2ac90e8b91a102af/z-image.webp",
+    "sensenova": "assets/0aadf2920e06fcb0cefb0aec2ac90e8b91a102af/sensenova.webp",
+    "sensenova-mot-sft": "assets/0aadf2920e06fcb0cefb0aec2ac90e8b91a102af/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/0aadf2920e06fcb0cefb0aec2ac90e8b91a102af/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "0ba802c7a767dd42a5a3a9ff9071ebc1d82e1ae8",
+   "major": "汽车",
+   "sub": "其他车型",
+   "source": "dreamina",
+   "prompt": "This is a moody, atmospheric night photograph that captures a tense and mysterious scene centered around a white car. The image is characterized by its dramatic lighting, stark contrasts, and a sense of narrative ambiguity.\n\nThe main subject is a white, four-door sedan, likely a BMW from the late 1980s or early 1990s, positioned in the foreground and angled towards the viewer. Its headlights are on, casting a bright, focused beam of light that illuminates the front of the car and the asphalt in front of it. This light creates a strong contrast with the surrounding darkness, making the car the undeniable focal point. The car's design features include a prominent grille with the BMW logo, a chrome bumper, and distinctive multi-spoke alloy wheels. The paint appears to be a clean, bright white, which stands out sharply against the dark background.\n\nThe scene is populated by a group of people, all of whom appear to be men, gathered around the car. Their actions and postures suggest a moment of crisis or investigation. On the left, two men stand in the shadows, their backs mostly to the camera, observing the scene. In the center, a man in a dark jacket stands with his hands on his hips, looking towards the right. To his right, another man in a jacket gestures with his arm, as if pointing or explaining something. Further back, a man in a light-colored jacket is also gesturing, while a woman in a dark jacket stands beside him. In the foreground on the right, a man is kneeling on the ground, seemingly inspecting the front wheel or the undercarriage of the car. Another man stands nearby, looking down at the kneeling figure. The group is arranged in a loose semi-circle around the vehicle, creating a sense of shared focus and tension.\n\nThe background is almost entirely black, indicating a very dark night. A second, lighter-colored car is partially visible on the far right, but it is out of focus and in shadow. The ground is a dark, textured asphalt surface, which reflects the light from the car's headlights, creating a bright patch on the pavement. The overall lighting is highly directional, coming from the car's headlights, which creates deep shadows and a high-contrast, cinematic quality. The color palette is dominated by the stark white of the car, the dark blacks and greys of the night and the people's clothing, and the cool, bluish-white of the artificial light. The texture of the asphalt is visible in the illuminated area, while the rest of the scene is shrouded in darkness.\n\nThe spatial arrangement places the car and the immediate group in the foreground, drawing the viewer's eye to the central action. The people are positioned at various depths, creating a sense of three-dimensional space. The dynamic context is one of suspense and mystery. The scene could be a car breakdown, a crime scene, or a clandestine meeting. The lack of clear context, combined with the dramatic lighting and the serious expressions of the individuals, leaves the narrative open to interpretation, evoking a feeling of unease and anticipation.",
+   "original_prompt": null,
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/0ba802c7a767dd42a5a3a9ff9071ebc1d82e1ae8/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/0ba802c7a767dd42a5a3a9ff9071ebc1d82e1ae8/gemini-3.1-flash-image-preview.webp",
+    "z-image": "assets/0ba802c7a767dd42a5a3a9ff9071ebc1d82e1ae8/z-image.webp",
+    "sensenova": "assets/0ba802c7a767dd42a5a3a9ff9071ebc1d82e1ae8/sensenova.webp",
+    "sensenova-mot-sft": "assets/0ba802c7a767dd42a5a3a9ff9071ebc1d82e1ae8/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/0ba802c7a767dd42a5a3a9ff9071ebc1d82e1ae8/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "2f25bbc8b0bef0eadc95f4a8bdf441ea9c519f2b",
+   "major": "其他",
+   "sub": "不可归类",
+   "source": "pexels",
+   "prompt": "A meticulously crafted 2021 one-ounce 9999 pure silver round coin, encased in a clear protective capsule, is gently held by a gloved hand. The coin's obverse features a highly detailed, raised relief depiction of an Australian Kookaburra perched on a branch, its textured feathers, sharp beak, and watchful eye rendered with lifelike precision. Surrounding the bird, the inscription \"AUSTRALIAN KOOKABURRA\" arcs along the upper rim, while \"2021 1oz 9999 SILVER\" is engraved along the lower edge, with a small \"P\" mint mark visible near the right side. The coin's surface gleams under soft, diffused lighting, highlighting its metallic sheen and intricate engraving, set against a clean, minimalist white background that emphasizes the coin’s craftsmanship and collectible quality.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/2f25bbc8b0bef0eadc95f4a8bdf441ea9c519f2b/original.webp",
+    "gpt-image-2": "assets/2f25bbc8b0bef0eadc95f4a8bdf441ea9c519f2b/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/2f25bbc8b0bef0eadc95f4a8bdf441ea9c519f2b/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/2f25bbc8b0bef0eadc95f4a8bdf441ea9c519f2b/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/2f25bbc8b0bef0eadc95f4a8bdf441ea9c519f2b/z-image.webp",
+    "qwen-image-2.0-pro": "assets/2f25bbc8b0bef0eadc95f4a8bdf441ea9c519f2b/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/2f25bbc8b0bef0eadc95f4a8bdf441ea9c519f2b/sensenova.webp",
+    "sensenova-mot-sft": "assets/2f25bbc8b0bef0eadc95f4a8bdf441ea9c519f2b/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/2f25bbc8b0bef0eadc95f4a8bdf441ea9c519f2b/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "68368e9b117e183bf425f45f321e55099a164d42",
+   "major": "其他",
+   "sub": "解析失败",
+   "source": "pexels",
+   "prompt": "Orange and Yellow Smoke Effect",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/68368e9b117e183bf425f45f321e55099a164d42/original.webp",
+    "gpt-image-2": "assets/68368e9b117e183bf425f45f321e55099a164d42/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/68368e9b117e183bf425f45f321e55099a164d42/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/68368e9b117e183bf425f45f321e55099a164d42/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/68368e9b117e183bf425f45f321e55099a164d42/z-image.webp",
+    "qwen-image-2.0-pro": "assets/68368e9b117e183bf425f45f321e55099a164d42/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/68368e9b117e183bf425f45f321e55099a164d42/sensenova.webp",
+    "sensenova-mot-sft": "assets/68368e9b117e183bf425f45f321e55099a164d42/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/68368e9b117e183bf425f45f321e55099a164d42/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "80d72cacd5e5c015904bd3e4090e4e0cd2d1d0c9",
+   "major": "其他",
+   "sub": "不可归类",
+   "source": "pexels",
+   "prompt": "A gloved hand, clad in a pristine white golf glove with fine perforations and reinforced stitching, delicately cradles the sleek, modern head of a black golf putter against a pitch-black background. The putter’s face is smooth and matte, accented by a subtle, glowing blue outline that traces its contours, suggesting a high-tech or premium design. The shaft, dark and slender, extends from the head, its grip area partially visible as it curves gently into the hand. The lighting is dramatic and focused, casting sharp highlights on the glove’s texture and the putter’s surface while leaving the rest of the scene in deep shadow, emphasizing the object’s form and the precision of the grip.",
+   "original_prompt": null,
+   "has_original": true,
+   "images": {
+    "original": "assets/80d72cacd5e5c015904bd3e4090e4e0cd2d1d0c9/original.webp",
+    "gpt-image-2": "assets/80d72cacd5e5c015904bd3e4090e4e0cd2d1d0c9/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/80d72cacd5e5c015904bd3e4090e4e0cd2d1d0c9/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/80d72cacd5e5c015904bd3e4090e4e0cd2d1d0c9/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/80d72cacd5e5c015904bd3e4090e4e0cd2d1d0c9/z-image.webp",
+    "qwen-image-2.0-pro": "assets/80d72cacd5e5c015904bd3e4090e4e0cd2d1d0c9/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/80d72cacd5e5c015904bd3e4090e4e0cd2d1d0c9/sensenova.webp",
+    "sensenova-mot-sft": "assets/80d72cacd5e5c015904bd3e4090e4e0cd2d1d0c9/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/80d72cacd5e5c015904bd3e4090e4e0cd2d1d0c9/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "0347297e2b6fd8e6a3b051b897860780594d15b8",
+   "major": "其他",
+   "sub": "跨类拼合",
+   "source": "crawl",
+   "prompt": "1、生成一张东方神话水墨幻想风的双人决战海报：两位原创古风女性角色，一位驾驭赤焰凤凰羽，一位操控冰晶流云与金色铃阵，在山海异境的断桥与瀑布之间迎面对立，人物衣袂大幅飘动，构图上下纵深强烈，留白与爆发并存，媒介为水墨晕染结合重彩工笔，主色为朱砂红、月白、青黛与鎏金，气质诗性、凌厉、传奇，适合作为国风动作游戏宣传海报  \n2、生成一张 Y2K 甜酷复古风女子流行团体专辑封面：5 位成员在闪粉摄影棚内围绕透明充气沙发摆出夸张时尚姿态，服装融合低腰、亮片、毛绒、金属链与彩色墨镜，背景是爱心、星星、泡泡字与镜面反射元素，采用正面平拍构图，粉蓝、银色、糖果紫和亮黄配色，高饱和、高反差，青春、自信、流行文化冲击感强  \n3、请你生成一张“宗门与命运网络”式的人物关系图：画面中心是一座悬浮古塔，不同关键人物分布在塔的层级与周围星轨节点中，通过发光丝线和印章标签连接，关系按阵营、血缘、恩怨、成长路径四层编码展示，结合地图、法阵、卷轴批注和角色剪影，整体像一张奇幻世界观档案板，视觉清晰、信息密集但不杂乱  \n4、帮我生成一张短视频首页截图感的清新生活方式女博主画面：主角在日光充足的奶油色公寓厨房里记录早晨 v-log，穿浅色针织衫与简约耳饰，桌面有咖啡、鲜花、烘焙点心，界面模拟真实短视频应用首页布局，带头像、标题、评论按钮、热榜入口与底部导航栏，整体色调米白、浅木色、鼠尾草绿，氛围温柔、干净、治愈",
+   "original_prompt": "1、生成不知火舞和貂蝉的游戏对战海报图\n2、生成一张K-pop团体时尚专辑封面\n3、请你生成 《斗破苍穹》 的关键人物关系图\n4、帮我截一张上传图片的抖音首页的女网红图",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/0347297e2b6fd8e6a3b051b897860780594d15b8/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/0347297e2b6fd8e6a3b051b897860780594d15b8/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/0347297e2b6fd8e6a3b051b897860780594d15b8/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/0347297e2b6fd8e6a3b051b897860780594d15b8/z-image.webp",
+    "qwen-image-2.0-pro": "assets/0347297e2b6fd8e6a3b051b897860780594d15b8/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/0347297e2b6fd8e6a3b051b897860780594d15b8/sensenova.webp",
+    "sensenova-mot-sft": "assets/0347297e2b6fd8e6a3b051b897860780594d15b8/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/0347297e2b6fd8e6a3b051b897860780594d15b8/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "c064471b04874ef0a8675dafea5dcd63ee4f624e",
+   "major": "其他",
+   "sub": "跨类拼合",
+   "source": "crawl",
+   "prompt": "1、生成一张复古科幻 pulp magazine 风格的双女主宇宙决斗海报：两位原创女性角色分别驾驶拟人化能量装甲与星环魔导装置，在环形土星轨道上的残骸战场中对峙，背景有行星阴影、爆炸碎片、霓虹星云与巨型太空站，构图夸张张力十足，采用 70 年代复古未来主义插画风，颗粒质感明显，橙红、青蓝、奶油黄撞色，气质热烈、冒险、传奇  \n2、生成一张梦幻超现实风格的流行女团专辑封面：成员们漂浮在一片倒置的花园天穹中，脚下是云层与镜湖，上方悬挂巨大钟表、蝴蝶、玻璃果实和发光纱幔，服装为轻盈高定礼服与未来珠饰混搭，构图采用中心旋涡式视觉引导，配色是雾粉、薄荷绿、珍珠白、微光金，情绪梦境、唯美、神秘，像艺术概念专辑封面  \n3、请你生成一张“星图式角色关系图”：把关键人物设计成不同星座节点中的发光肖像，整个关系网络铺陈在深空星盘之上，每条关系线都带有不同天体符号和颜色编码，中心主角像最亮主星，周围按阵营和成长阶段分层展开，背景融合银河、古老占星图、金箔刻度与手写批注，兼具信息图清晰度和幻想插画美感  \n4、帮我生成一张短视频首页截图感的旅行系女博主画面：主角站在海边旧火车站月台上，穿风衣与长裙，海风吹动头发，正在拍摄旅行记录短视频，界面模拟真实平台首页，含推荐标签、位置定位、点赞评论图标、音乐名称与底部导航，整体画面带胶片滤镜与轻微颗粒，色调是海盐蓝、夕阳橙、米白，氛围自由、文艺、治愈",
+   "original_prompt": "1、生成不知火舞和貂蝉的游戏对战海报图\n2、生成一张K-pop团体时尚专辑封面\n3、请你生成 《斗破苍穹》 的关键人物关系图\n4、帮我截一张上传图片的抖音首页的女网红图",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/c064471b04874ef0a8675dafea5dcd63ee4f624e/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/c064471b04874ef0a8675dafea5dcd63ee4f624e/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/c064471b04874ef0a8675dafea5dcd63ee4f624e/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/c064471b04874ef0a8675dafea5dcd63ee4f624e/z-image.webp",
+    "qwen-image-2.0-pro": "assets/c064471b04874ef0a8675dafea5dcd63ee4f624e/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/c064471b04874ef0a8675dafea5dcd63ee4f624e/sensenova.webp",
+    "sensenova-mot-sft": "assets/c064471b04874ef0a8675dafea5dcd63ee4f624e/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/c064471b04874ef0a8675dafea5dcd63ee4f624e/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "56ec4c0ddf5e17668345806daf9ebffde30bae55",
+   "major": "其他",
+   "sub": "解析失败",
+   "source": "crawl",
+   "prompt": "以“季节与天气转换”为核心：保留第二张图的所有主体、布局和语义内容，仅借用第一张图中的雪后阴天氛围、漫反射冷光、冬季低色温、空气中微小雪雾、压低对比与静默感，将第二张图重塑为同样天气与时间状态下的画面。不要复制第一张图中的场景元素，只迁移光照模型、色彩气候、空间湿冷感和环境情绪。输出 5 张图，分别控制为轻度冬化、中度冬化、重度冬化、极简清冷版、写实摄影版；画面自然统一，不出现内容变化、材质错乱或光影不合逻辑。",
+   "original_prompt": "将一张图的灯光、氛围、时间效果应用到另一张图，保留原有内容，生成5张图。",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/56ec4c0ddf5e17668345806daf9ebffde30bae55/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/56ec4c0ddf5e17668345806daf9ebffde30bae55/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/56ec4c0ddf5e17668345806daf9ebffde30bae55/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/56ec4c0ddf5e17668345806daf9ebffde30bae55/z-image.webp",
+    "sensenova": "assets/56ec4c0ddf5e17668345806daf9ebffde30bae55/sensenova.webp",
+    "sensenova-mot-sft": "assets/56ec4c0ddf5e17668345806daf9ebffde30bae55/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/56ec4c0ddf5e17668345806daf9ebffde30bae55/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "de9b072b9728ab364c2ac3d46e5a9bc5a13e2068",
+   "major": "其他",
+   "sub": "跨类拼合",
+   "source": "crawl",
+   "prompt": "1、生成一张纸雕舞台风格的双角色对战海报：两位原创女性角色分别象征“春雷”与“深海低语”，整个场景由多层切纸、立体纸板、镂空窗格与投影构成，角色像精致纸偶却拥有强烈动作姿态，在层叠的纸山、纸浪和纸云之间展开对决，构图强调前中后景纸层空间，灯光从侧后方穿透形成戏剧阴影，配色为孔雀蓝、珊瑚红、象牙白与墨黑，艺术装置感强  \n2、生成一张极简北欧高级时尚感的女子组合专辑封面：4 位成员站在纯色无缝背景前，姿态克制、间距精确，服装采用结构化剪裁、柔雾羊毛与低饱和金属饰品，构图极度简洁但强调身体线条和群像秩序，色彩以灰粉、雾蓝、奶白、浅沙色为主，柔光摄影棚质感，冷静、成熟、品牌化，像顶级独立流行乐专辑封面  \n3、请你生成一张“博物馆展板式”关键人物关系图：把主要人物设计成陈列在展柜中的档案卡、剪影、印章、遗物和手写注释，关系通过红线、图钉、透明标签与年代时间轴相连，整体像一面被策展人精心整理的奇幻世界档案墙，画面兼具学术考据感与戏剧张力，暖灰、旧纸黄、暗红、墨绿配色，信息清楚且富有探索感  \n4、帮我生成一张短视频首页截图感的校园系女创作者画面：主角在傍晚的大学图书馆外台阶前录制日常分享，穿简洁学院风穿搭，手拿书本与耳机，背景有路灯、树影、自行车和来往学生，界面模拟真实短视频应用首页，包含标题文案、点赞评论收藏、相关话题标签与底部导航栏，整体色调柔和偏金棕与浅蓝，青春、真实、轻松、有生活感",
+   "original_prompt": "1、生成不知火舞和貂蝉的游戏对战海报图\n2、生成一张K-pop团体时尚专辑封面\n3、请你生成 《斗破苍穹》 的关键人物关系图\n4、帮我截一张上传图片的抖音首页的女网红图",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/de9b072b9728ab364c2ac3d46e5a9bc5a13e2068/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/de9b072b9728ab364c2ac3d46e5a9bc5a13e2068/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/de9b072b9728ab364c2ac3d46e5a9bc5a13e2068/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/de9b072b9728ab364c2ac3d46e5a9bc5a13e2068/z-image.webp",
+    "qwen-image-2.0-pro": "assets/de9b072b9728ab364c2ac3d46e5a9bc5a13e2068/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/de9b072b9728ab364c2ac3d46e5a9bc5a13e2068/sensenova.webp",
+    "sensenova-mot-sft": "assets/de9b072b9728ab364c2ac3d46e5a9bc5a13e2068/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/de9b072b9728ab364c2ac3d46e5a9bc5a13e2068/sensenova-mot-infographic.webp"
+   }
+  },
+  {
+   "hash": "f00a381e7a27dced48e5fe6e8dd6bc078f4cc63b",
+   "major": "其他",
+   "sub": "跨类拼合",
+   "source": "crawl",
+   "prompt": "1、生成一张黑暗奇幻哥特风双角色对抗海报：两位原创女性战士分别象征“血月诅咒”与“白骨祷言”，在废弃大教堂内隔着破碎玫瑰窗相互逼视，角色设计包含羽毛冠、裂纹盔甲、长纱、骨饰与符文武器，构图采用中轴对称与前后景层叠，光源来自高处月光与地面烛火，主色为黑紫、酒红、惨白与古金，情绪压迫、肃穆、危险，超高细节暗黑游戏海报风  \n2、生成一张先锋艺术摄影感的偶像团体专辑封面：7 位成员置身一座被水淹没一半的极简混凝土空间，人物姿态克制、表情冷静，服装是解构主义黑白时装与少量液态金属配饰，背景极简但有大面积倒影和涟漪，构图疏离、留白感强，黑白灰为主，仅点缀微弱蓝光，整体像高端时尚品牌与实验电子音乐联名封面  \n3、请你生成一张“命运审判庭”主题的人物关系图：所有关键角色以半身浮雕肖像的方式排列在巨大圆形审判盘四周，中心是象征世界规则的发光天平，不同关系用不同材质的连线表现，如金线表示盟友、断裂铁链表示仇恨、红蜡封印表示秘密、树根状纹路表示血缘，整体风格像古代壁画与奇幻 UI 的融合，庄严、复杂、强叙事  \n4、帮我生成一张短视频平台首页截图感的高冷时尚女创作者画面：她站在高级酒店走廊的镜面电梯前，手持手机进行时尚穿搭展示，穿极简黑色长外套与锐利金属耳饰，界面采用真实短视频推荐页布局，含关注、评论、收藏、音乐条与底部标签栏，环境是冷色灯带与大理石反光，整体银灰、黑、冰蓝色调，质感高级、都市、疏离",
+   "original_prompt": "1、生成不知火舞和貂蝉的游戏对战海报图\n2、生成一张K-pop团体时尚专辑封面\n3、请你生成 《斗破苍穹》 的关键人物关系图\n4、帮我截一张上传图片的抖音首页的女网红图",
+   "has_original": false,
+   "images": {
+    "gpt-image-2": "assets/f00a381e7a27dced48e5fe6e8dd6bc078f4cc63b/gpt-image-2.webp",
+    "gemini-3.1-flash-image-preview": "assets/f00a381e7a27dced48e5fe6e8dd6bc078f4cc63b/gemini-3.1-flash-image-preview.webp",
+    "doubao-seedream-5-0-260128": "assets/f00a381e7a27dced48e5fe6e8dd6bc078f4cc63b/doubao-seedream-5-0-260128.webp",
+    "z-image": "assets/f00a381e7a27dced48e5fe6e8dd6bc078f4cc63b/z-image.webp",
+    "qwen-image-2.0-pro": "assets/f00a381e7a27dced48e5fe6e8dd6bc078f4cc63b/qwen-image-2.0-pro.webp",
+    "sensenova": "assets/f00a381e7a27dced48e5fe6e8dd6bc078f4cc63b/sensenova.webp",
+    "sensenova-mot-sft": "assets/f00a381e7a27dced48e5fe6e8dd6bc078f4cc63b/sensenova-mot-sft.webp",
+    "sensenova-mot-infographic": "assets/f00a381e7a27dced48e5fe6e8dd6bc078f4cc63b/sensenova-mot-infographic.webp"
+   }
+  }
+ ]
+}

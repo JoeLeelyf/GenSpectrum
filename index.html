@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GenSpectrum: A Multi-Model, Multi-Task Text-to-Image Corpus</title>
+  <meta name="description" content="GenSpectrum is a prompt-aligned dataset and benchmark of 72,523 images from 8 frontier text-to-image generators, with matched real/generated pairs across 9 content domains.">
+
+  <meta property="og:title" content="GenSpectrum: A Multi-Model, Multi-Task Text-to-Image Corpus">
+  <meta property="og:description" content="A prompt-aligned dataset & benchmark for studying frontier text-to-image generators.">
+  <meta property="og:image" content="static/images/teaser.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316162a'/%3E%3Crect x='6' y='9' width='3.4' height='14' rx='1.7' fill='%23a5b4fc'/%3E%3Crect x='11' y='6' width='3.4' height='20' rx='1.7' fill='%2367e8f9'/%3E%3Crect x='16' y='9' width='3.4' height='14' rx='1.7' fill='%23c4b5fd'/%3E%3Crect x='21' y='12' width='3.4' height='9' rx='1.7' fill='%23f0abfc'/%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="static/css/index.css">
+  <link rel="stylesheet" href="viewer/viewer.css">
+</head>
+<body>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero gs-hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop has-text-centered">
+      <h1 class="gs-title">GenSpectrum</h1>
+      <h2 class="gs-subtitle">A Multi-Model, Multi-Task Text-to-Image Corpus</h2>
+
+      <div class="gs-authors">
+        <span class="author-block">Juncheng Yan<sup>*&thinsp;1,2</sup>,</span>
+        <span class="author-block">Yifei Li<sup>*&thinsp;1,2</sup>,</span>
+        <span class="author-block">Yanran Zhang<sup>1</sup>,</span>
+        <span class="author-block">Yu Zheng<sup>1</sup>,</span>
+        <span class="author-block">Borui Zhang<sup>1</sup>,</span>
+        <span class="author-block">Bin Fu<sup>2</sup>,</span>
+        <span class="author-block">Yu Qiao<sup>2</sup>,</span>
+        <span class="author-block">Jiwen Lu<sup>1</sup></span>
+      </div>
+
+      <div class="gs-affil">
+        <span><sup>1</sup>Tsinghua University</span>
+        <span class="affil-sep">·</span>
+        <span><sup>2</sup>Shanghai AI Laboratory</span>
+      </div>
+      <div class="gs-equal"><sup>*</sup>Equal contribution</div>
+
+      <!-- Link buttons -->
+      <div class="gs-buttons">
+        <a class="button is-rounded gs-btn gs-btn-dark" href="static/pdfs/GenSpectrum.pdf">
+          <span class="icon"><i class="fas fa-file-pdf"></i></span><span>Paper</span>
+        </a>
+        <a class="button is-rounded gs-btn gs-btn-disabled" title="arXiv coming soon">
+          <span class="icon"><i class="ai ai-arxiv"></i></span><span>arXiv (soon)</span>
+        </a>
+        <a class="button is-rounded gs-btn gs-btn-dark" href="https://modelscope.cn/datasets/joeleelyf/GenSpectrum" target="_blank" rel="noopener">
+          <span class="icon"><i class="fas fa-database"></i></span><span>Dataset</span>
+        </a>
+        <a class="button is-rounded gs-btn gs-btn-dark" href="https://github.com/JoeLeelyf/GenSpectrum" target="_blank" rel="noopener">
+          <span class="icon"><i class="fab fa-github"></i></span><span>Code</span>
+        </a>
+        <a class="button is-rounded gs-btn gs-btn-accent" href="#viewer">
+          <span class="icon"><i class="fas fa-images"></i></span><span>Explore Corpus</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TEASER ===================== -->
+<section class="section gs-section-tight">
+  <div class="container is-max-widescreen">
+    <figure class="gs-figure">
+      <img src="static/images/teaser.jpg" alt="GenSpectrum teaser">
+      <figcaption>
+        <b>What GenSpectrum captures.</b> <i>Top:</i> one prompt rendered by seven of GenSpectrum's
+        eight generators, which diverge markedly in composition, palette, and fidelity.
+        <i>Bottom:</i> real photographs paired with the image a generator produced from their captions
+        (the <code>pexels</code> source) — GenSpectrum's two signatures: <b>cross-model alignment</b>
+        and <b>matched real/generated pairs</b>.
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===================== ABSTRACT ===================== -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="gs-h2 has-text-centered">Abstract</h2>
+    <div class="gs-prose">
+      <p>
+        The rapid progress of text-to-image (T2I) generation is increasingly driven by frontier
+        proprietary systems, yet public resources for systematically studying their behavior remain
+        limited. Existing corpora often focus on a single generator, cover outdated models, or lack
+        prompt-aligned real images, which makes it hard to compare modern generators or to analyze
+        why they succeed and fail. We present <b>GenSpectrum</b>, a large-scale prompt-aligned
+        dataset and benchmark for evaluating frontier T2I models. The first release contains
+        <b>9,817 prompts</b> rendered through <b>eight</b> state-of-the-art generators
+        (GPT-Image-2, Gemini-3.1-Flash, Doubao-Seedream-5.0, Z-Image, Qwen-Image-2.0-Pro, and three
+        SenseNova variants), yielding <b>72,523 images</b> (70,525 generated and 1,998 real). All
+        samples are organized under a unified schema with prompt metadata and content-domain
+        annotations.
+      </p>
+      <p>
+        Because every prompt is aligned across models — and, for the <code>pexels</code> source,
+        against a real photograph — GenSpectrum is a general <i>testbed</i> for studying modern
+        generators: cross-model comparison, prompt following and in-image text rendering, generator
+        attribution, and AI-generated image detection, among others. As an initial study we benchmark
+        <b>16 detectors</b> and find that no single detector handles every generator: the strongest,
+        DDA, reaches 0.87 mean balanced accuracy, while detectors that look solved on older
+        generators — such as SAFE — fall to near chance on the two newest, Gemini-3.1-Flash and
+        Doubao-Seedream-5.0. We release GenSpectrum as the first version of a living dataset and
+        benchmark.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HIGHLIGHTS ===================== -->
+<section class="section gs-section-tight">
+  <div class="container is-max-desktop">
+    <div class="gs-cards">
+      <div class="gs-card"><div class="gs-card-ic">🧩</div><h3>Prompt-aligned</h3><p>The prompt is the unit of alignment — the same content compared side-by-side across all generators.</p></div>
+      <div class="gs-card"><div class="gs-card-ic">🖼️</div><h3>8 frontier models</h3><p>GPT-Image-2, Gemini-3.1-Flash, Doubao-Seedream-5.0, Z-Image, Qwen-Image-2.0-Pro & 3× SenseNova.</p></div>
+      <div class="gs-card"><div class="gs-card-ic">🔗</div><h3>Real / fake pairs</h3><p>1,998 real photographs paired with images generated from their captions for fair forensic study.</p></div>
+      <div class="gs-card"><div class="gs-card-ic">📊</div><h3>Multi-task testbed</h3><p>9 domains under one schema; detection ships first, with more downstream tasks to come.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== COMPOSITION ===================== -->
+<section class="section">
+  <div class="container is-max-widescreen">
+    <h2 class="gs-h2 has-text-centered">Dataset Composition</h2>
+    <p class="gs-lead has-text-centered">
+      9,817 prompts from three complementary sources — community API galleries (<code>crawl</code>),
+      design-platform prompts (<code>dreamina</code>), and real-photo captions (<code>pexels</code>) —
+      spanning nine content domains.
+    </p>
+    <figure class="gs-figure">
+      <img src="static/images/composition.png" alt="Dataset composition">
+      <figcaption>
+        <b>(a)</b> Prompt distribution over the nine content domains. <b>(b)</b> Generated images per
+        model plus matched real images; coverage is uneven by design, mirroring real API access.
+        <b>(c)</b> Prompts per source, broken down by domain.
+      </figcaption>
+    </figure>
+
+    <div class="gs-stats">
+      <div class="gs-stat"><div class="num">9,817</div><div class="lab">prompts</div></div>
+      <div class="gs-stat"><div class="num">72,523</div><div class="lab">images</div></div>
+      <div class="gs-stat"><div class="num">8</div><div class="lab">generators</div></div>
+      <div class="gs-stat"><div class="num">1,998</div><div class="lab">real pairs</div></div>
+      <div class="gs-stat"><div class="num">9</div><div class="lab">domains</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== INTERACTIVE VIEWER ===================== -->
+<section class="section gs-viewer-section" id="viewer">
+  <div class="container is-max-widescreen">
+    <h2 class="gs-h2 has-text-centered">Explore the Corpus</h2>
+    <p class="gs-lead has-text-centered">
+      Pick a domain, choose a prompt, and compare how every generator renders it — side by side.
+      Where a real reference photo exists (<code>pexels</code>), it is shown first.
+      <br><span class="gs-note">A curated, self-contained subset of the full corpus.</span>
+    </p>
+    <div id="gs-viewer" class="gs-viewer">
+      <div class="gs-viewer-loading"><span class="gs-spin"></span> Loading samples…</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== REAL/FAKE ===================== -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="gs-h2 has-text-centered">Matched Real / Generated Pairs</h2>
+    <p class="gs-lead has-text-centered">
+      The <code>pexels</code> source starts from a real photograph, captions it with a
+      vision–language model, and feeds that caption back to a generator — yielding an image aligned to
+      a genuine reference photo and enabling a class-balanced real-versus-generated protocol.
+    </p>
+    <figure class="gs-figure gs-figure-narrow">
+      <img src="static/images/realfake.jpg" alt="Matched real/fake pairs">
+      <figcaption>
+        Each row: a real Pexels photograph (left) and the image a generator produced from its caption
+        (right), across photographic domains.
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===================== BENCHMARK ===================== -->
+<section class="section gs-section-grey">
+  <div class="container is-max-widescreen">
+    <h2 class="gs-h2 has-text-centered">Benchmark: AI-Generated Image Detection</h2>
+    <p class="gs-lead has-text-centered">
+      Our first downstream task. 16 off-the-shelf detectors (8 discriminative + 8 generative) are
+      evaluated on prompt-matched <code>pexels</code> pairs, one generator at a time.
+      <b>No single detector is robust across all generators.</b>
+    </p>
+
+    <div class="columns is-vcentered">
+      <div class="column is-7">
+        <figure class="gs-figure">
+          <img src="static/images/heatmap.png" alt="Per-generator fake-recall heatmap">
+          <figcaption>
+            Per-generator fake-recall (detection rate). Gemini-3.1-Flash and Doubao-Seedream-5.0 form
+            two dark columns that hit <i>different</i> detectors — complementary blind spots.
+          </figcaption>
+        </figure>
+      </div>
+      <div class="column is-5">
+        <table class="gs-table">
+          <thead><tr><th>Detector</th><th>Type</th><th>Mean BAcc&nbsp;↑</th></tr></thead>
+          <tbody>
+            <tr class="is-top"><td>DDA</td><td>disc</td><td><b>0.871</b></td></tr>
+            <tr><td>SAFE</td><td>disc</td><td>0.837</td></tr>
+            <tr><td>OmniVL-Guard-2B</td><td>gen</td><td>0.835</td></tr>
+            <tr><td>Effort</td><td>disc</td><td>0.784</td></tr>
+            <tr><td>MIRROR</td><td>disc</td><td>0.769</td></tr>
+            <tr><td>Veritas</td><td>gen</td><td>0.733</td></tr>
+            <tr><td>DRCT</td><td>disc</td><td>0.715</td></tr>
+            <tr><td>FakeVLM</td><td>gen</td><td>0.708</td></tr>
+          </tbody>
+        </table>
+        <p class="gs-table-note">
+          SAFE is best on the older five generators (0.96–0.98) yet collapses to ~0.50 on the two
+          newest, while keeping 0.98 real-recall. See the paper for the full table.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ROADMAP ===================== -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="gs-h2 has-text-centered">A Living Resource</h2>
+    <div class="gs-roadmap">
+      <div class="gs-rm"><b>More generators</b><span>Keep pace with the frontier, with versioned metadata per model update.</span></div>
+      <div class="gs-rm"><b>Scale &amp; domains</b><span>More prompts and matched real images; targeted hard cases.</span></div>
+      <div class="gs-rm"><b>Beyond T2I</b><span>Image-editing pairs, multi-turn edits, and video generation.</span></div>
+      <div class="gs-rm"><b>Multi-dim eval</b><span>Quality, realism, prompt following, text rendering, attribution.</span></div>
+      <div class="gs-rm"><b>Mechanistic analysis</b><span>From leaderboards toward <i>why</i> a model wins or fails.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BIBTEX ===================== -->
+<section class="section gs-section-grey" id="bibtex">
+  <div class="container is-max-desktop">
+    <h2 class="gs-h2 has-text-centered">BibTeX</h2>
+    <pre class="gs-bibtex">@misc{yan2026genspectrum,
+  title        = {GenSpectrum: A Multi-Model, Multi-Task Text-to-Image Corpus},
+  author       = {Yan, Juncheng and Li, Yifei and Zhang, Yanran and Zheng, Yu and
+                  Zhang, Borui and Fu, Bin and Qiao, Yu and Lu, Jiwen},
+  year         = {2026},
+  howpublished = {Preprint / Technical Report},
+  url          = {https://github.com/JoeLeelyf/GenSpectrum}
+}</pre>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="gs-footer">
+  <div class="container has-text-centered">
+    <p>
+      Real photographs originate from <a href="https://www.pexels.com/" target="_blank" rel="noopener">Pexels</a>
+      and are used under its license. GenSpectrum is released for research use only.
+    </p>
+    <p class="gs-footer-sub">
+      Page template adapted from the
+      <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>,
+      based on <a href="https://nerfies.github.io/" target="_blank" rel="noopener">Nerfies</a>.
+    </p>
+  </div>
+</footer>
+
+<script src="viewer/viewer.js"></script>
+<script src="static/js/index.js"></script>
+</body>
+</html>
