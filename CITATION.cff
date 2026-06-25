@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use GenSpectrum, please cite it as below."
+title: "GenSpectrum: A Multi-Model, Multi-Task Text-to-Image Corpus"
+type: dataset
+year: 2026
+url: "https://github.com/JoeLeelyf/GenSpectrum"
+repository-artifact: "https://modelscope.cn/datasets/joeleelyf/GenSpectrum"
+authors:
+  - family-names: Yan
+    given-names: Juncheng
+  - family-names: Li
+    given-names: Yifei
+  - family-names: Zhang
+    given-names: Yanran
+  - family-names: Zheng
+    given-names: Yu
+  - family-names: Zhang
+    given-names: Borui
+  - family-names: Fu
+    given-names: Bin
+  - family-names: Qiao
+    given-names: Yu
+  - family-names: Lu
+    given-names: Jiwen
